@@ -15,7 +15,7 @@ test.describe('Agents > Training - Manage Training Workflow', () => {
   });
 
   test('Create a new training program successfully', async ({ trainingPage, trainingData }) => {
-    // Each run needs a unique name so re-runs don't collide with a previously created program.
+    // Each run needs a unique name so re-runs don't collide with a previously created programs.
     const programData = {
       ...trainingData.program,
       name: `${trainingData.program.namePrefix} ${Date.now()}`,
