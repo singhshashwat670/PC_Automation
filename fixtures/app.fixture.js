@@ -12,10 +12,12 @@ const AwardPage = require('../pages/award.page');
 const AdmissionPage = require('../pages/admission.page');
 const StudentAddressPage = require('../pages/studentAddress.page');
 const TrainingPage = require('../pages/training.page');
+const EtmProviderPage = require('../pages/etmProvider.page');
+const EtmLocationHeadPage = require('../pages/etmLocationHead.page');
 
 // Shared logger and config/test-data readers
 const logger = require('../utils/logger');
-const { getEnvConfig, getUsers, getPackageData, getStudentData, getTrainingData } = require('../utils/configReader');
+const { getEnvConfig, getUsers, getPackageData, getStudentData, getTrainingData, getEtmData } = require('../utils/configReader');
 
 function sanitizeFileName(name) {
   return name.replace(/[<>:"/\\|?*]+/g, '_').replace(/\s+/g, '_');
@@ -47,6 +49,11 @@ exports.test = base.test.extend({
     await use(getTrainingData());
   },
 
+  // Easy Training Manager end-to-end flow test data loaded from config
+  etmData: async ({}, use) => {
+    await use(getEtmData());
+  },
+
   // Exposes the shared logger instance to tests
   logger: async ({}, use) => {
     await use(logger);
@@ -70,11 +77,21 @@ exports.test = base.test.extend({
       `${sanitizeFileName(testInfo.title)}.png`
     );
 
-    await page.screenshot({ path: screenshotPath, fullPage: true });
-    await testInfo.attach(passed ? 'passed-screenshot' : 'failure-screenshot', {
-      path: screenshotPath,
-      contentType: 'image/png'
-    });
+    // The page can already be closed (e.g. run interrupted by --max-failures or a closed headed
+    // window); a failing screenshot here must not add a second error that hides the real one.
+    if (page.isClosed()) {
+      logger.error(`Screenshot skipped - page already closed: ${testInfo.title}`);
+    } else {
+      try {
+        await page.screenshot({ path: screenshotPath, fullPage: true });
+        await testInfo.attach(passed ? 'passed-screenshot' : 'failure-screenshot', {
+          path: screenshotPath,
+          contentType: 'image/png'
+        });
+      } catch (error) {
+        logger.error(`Could not capture screenshot for "${testInfo.title}": ${error.message}`);
+      }
+    }
 
     if (passed) {
       logger.info(`Test passed: ${testInfo.title}`);
@@ -117,6 +134,16 @@ exports.test = base.test.extend({
 
   trainingPage: async ({ page }, use) => {
     await use(new TrainingPage(page));
+  },
+
+  // Easy Training Manager role pages share the single (maximized) test window;
+  // roles switch by logging out and back in rather than opening extra browser windows
+  etmProviderPage: async ({ page, envConfig }, use) => {
+    await use(new EtmProviderPage(page, envConfig));
+  },
+
+  etmLocationHeadPage: async ({ page, envConfig }, use) => {
+    await use(new EtmLocationHeadPage(page, envConfig));
   }
 });
 

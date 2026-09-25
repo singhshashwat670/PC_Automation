@@ -1,0 +1,70 @@
+{
+  "providerOrgName": "",
+  "counsellorName": "",
+  "existingProgramName": "",
+  "program": {
+    "namePrefix": "ETM Program",
+    "description": "E2E automated program created by Playwright.",
+    "estimatedTimeMinutes": 30,
+    "assessmentRequired": true,
+    "allowDownload": true
+  },
+  "roles": [
+    "Location Head",
+    "Counsellor"
+  ],
+  "topic": {
+    "namePrefix": "Topic 1",
+    "description": "Topic 1 created by the ETM end-to-end suite."
+  },
+  "content": {
+    "type": "Youtube video link",
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "descriptionPrefix": "Sample content"
+  },
+  "questions": [
+    {
+      "type": "Multiple Choice",
+      "textPrefix": "ETM Question 1",
+      "options": [
+        {
+          "text": "Correct answer 1",
+          "correct": true
+        },
+        {
+          "text": "Wrong answer 1",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "Multiple Choice",
+      "textPrefix": "ETM Question 2",
+      "options": [
+        {
+          "text": "Correct answer 2",
+          "correct": true
+        },
+        {
+          "text": "Wrong answer 2",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "type": "Multiple Choice",
+      "textPrefix": "ETM Question 3",
+      "options": [
+        {
+          "text": "Correct answer 3",
+          "correct": true
+        },
+        {
+          "text": "Wrong answer 3",
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "questionsToDisplay": 3
+}

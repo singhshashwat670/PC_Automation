@@ -1,5 +1,5 @@
 {
   "env": "test",
-  "baseURL": "https://testv5.ascentone.org/login.aspx",
+  "baseURL": "http://oca-azure-test:8401/Login.aspx",
   "timeout": 30000
 }

@@ -50,11 +50,16 @@ function getTrainingData() {
   return readJson('test-data/trainingData.json');
 }
 
+function getEtmData() {
+  return readJson('test-data/etmData.json');
+}
+
 module.exports = {
   readJson,
   getEnvConfig,
   getUsers,
   getPackageData,
   getStudentData,
-  getTrainingData
+  getTrainingData,
+  getEtmData
 };
