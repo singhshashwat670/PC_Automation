@@ -13042,3 +13042,1974 @@
 2026-09-17 12:28:10 [INFO] ===== Manage Training Test Execution Completed Successfully =====
 2026-09-17 12:28:11 [INFO] Test passed: Create a new training program successfully
 2026-09-17 12:28:11 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_a_new_training_program_successfully.png
+2026-09-17 15:54:19 [INFO] Starting test: Create a new training program successfully
+2026-09-17 15:54:19 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-17 15:54:19 [INFO] Navigating to login page
+2026-09-17 15:54:25 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-17 15:54:27 [INFO] Validating dashboard
+2026-09-17 15:54:27 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-17 15:54:38 [INFO] Validating Manage Training page is loaded
+2026-09-17 15:54:43 [INFO] Clicking Add Program
+2026-09-17 15:54:44 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789640667087","startDate":"2026-09-17"}
+2026-09-17 15:54:44 [INFO] Entering program name: Playwright Automated Program 1789640667087
+2026-09-17 15:54:44 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-17 15:54:44 [INFO] Entering estimated training time: 30 minutes
+2026-09-17 15:54:44 [INFO] Entering program start date: 2026-09-17
+2026-09-17 15:54:44 [INFO] Toggling "Assessment required"
+2026-09-17 15:54:44 [INFO] Saving program
+2026-09-17 15:54:45 [INFO] Searching program: Playwright Automated Program 1789640667087
+2026-09-17 15:54:46 [INFO] Validating program was created: Playwright Automated Program 1789640667087
+2026-09-17 15:54:47 [INFO] ===== Manage Training Test Execution Completed Successfully =====
+2026-09-17 15:54:47 [INFO] Test passed: Create a new training program successfully
+2026-09-17 15:54:47 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_a_new_training_program_successfully.png
+2026-09-17 16:39:31 [INFO] Starting test: Create a new training program successfully
+2026-09-17 16:39:31 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-17 16:39:31 [INFO] Navigating to login page
+2026-09-17 16:39:36 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-17 16:39:38 [INFO] Validating dashboard
+2026-09-17 16:39:38 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-17 16:39:49 [INFO] Validating Manage Training page is loaded
+2026-09-17 16:39:54 [INFO] Clicking Add Program
+2026-09-17 16:39:54 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789643378209","startDate":"2026-09-17"}
+2026-09-17 16:39:54 [INFO] Entering program name: Playwright Automated Program 1789643378209
+2026-09-17 16:39:54 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-17 16:39:54 [INFO] Entering estimated training time: 30 minutes
+2026-09-17 16:39:55 [INFO] Entering program start date: 2026-09-17
+2026-09-17 16:39:55 [INFO] Toggling "Assessment required"
+2026-09-17 16:39:55 [INFO] Saving program
+2026-09-17 16:39:56 [INFO] Searching program: Playwright Automated Program 1789643378209
+2026-09-17 16:39:57 [INFO] Validating program was created: Playwright Automated Program 1789643378209
+2026-09-17 16:39:58 [INFO] ===== Manage Training Test Execution Completed Successfully =====
+2026-09-17 16:39:58 [INFO] Test passed: Create a new training program successfully
+2026-09-17 16:39:58 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_a_new_training_program_successfully.png
+2026-09-17 17:23:23 [INFO] Starting test: Create student and validate via search successfully
+2026-09-17 17:23:23 [INFO] ===== Admissions Test Execution Started =====
+2026-09-17 17:23:23 [INFO] Navigating to login page
+2026-09-17 17:23:28 [INFO] Logging in with user: oceanic.admin@yopmail.com
+2026-09-17 17:23:29 [INFO] Validating dashboard
+2026-09-17 17:23:29 [INFO] Navigating: Education Providers > Applications > Admissions
+2026-09-17 17:23:44 [INFO] Validating Admissions page loaded
+2026-09-17 17:23:54 [INFO] Clicking New student button
+2026-09-17 17:23:55 [INFO] Entering student email: Divya.1789646009952@yopmail.com
+2026-09-17 17:23:55 [INFO] Selecting mobile country code: IND (+91)
+2026-09-17 17:23:55 [INFO] Entering mobile number: 7033021525
+2026-09-17 17:23:55 [INFO] Selecting title: Mrs
+2026-09-17 17:23:56 [INFO] Entering given name: Divya
+2026-09-17 17:23:56 [INFO] Entering family name: Paul
+2026-09-17 17:23:56 [INFO] Entering preferred name: Divya
+2026-09-17 17:23:56 [INFO] Selecting gender: Female
+2026-09-17 17:23:56 [INFO] Entering date of birth: 2012-06-02
+2026-09-17 17:23:56 [INFO] Selecting marital status: Married
+2026-09-17 17:23:57 [INFO] Entering date of marriage: 2020-05-15
+2026-09-17 17:23:57 [INFO] Selecting preferred study destination: India
+2026-09-17 17:23:57 [INFO] Selecting country of birth: India
+2026-09-17 17:23:58 [INFO] Selecting country of citizenship: India
+2026-09-17 17:23:58 [INFO] Selecting country of current residency: India
+2026-09-17 17:23:58 [INFO] Entering emergency contact given name: Amit
+2026-09-17 17:23:58 [INFO] Selecting relationship to student: Friend
+2026-09-17 17:23:59 [INFO] Entering emergency contact email: amit@yopmail.com
+2026-09-17 17:23:59 [INFO] Selecting emergency contact mobile country code: IND (+91)
+2026-09-17 17:23:59 [INFO] Entering emergency contact mobile number: 8126415493
+2026-09-17 17:24:00 [INFO] Selecting "Is English your first language": Yes
+2026-09-17 17:24:00 [INFO] Clicking Done to create student
+2026-09-17 17:24:00 [INFO] Validating created student profile for: Divya
+2026-09-17 17:24:18 [INFO] Validating Admissions page loaded
+2026-09-17 17:24:22 [INFO] Searching for student: Divya.1789646009952@yopmail.com
+2026-09-17 17:24:23 [INFO] Validating search result row for: Divya.1789646009952@yopmail.com
+2026-09-17 17:24:23 [INFO] ===== Admissions Test Execution Completed Successfully =====
+2026-09-17 17:24:23 [INFO] Test passed: Create student and validate via search successfully
+2026-09-17 17:24:23 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_student_and_validate_via_search_successfully.png
+2026-09-18 10:52:09 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:52:09 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 10:52:09 [INFO] Navigating to login page
+2026-09-18 10:52:14 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 10:52:15 [INFO] Validating dashboard
+2026-09-18 10:52:16 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 10:52:27 [INFO] Validating Manage Training page is loaded
+2026-09-18 10:53:58 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:53:58 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 10:53:58 [INFO] Navigating to login page
+2026-09-18 10:54:03 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 10:54:04 [INFO] Validating dashboard
+2026-09-18 10:54:04 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 10:54:14 [INFO] Validating Manage Training page is loaded
+2026-09-18 10:54:18 [INFO] Clicking Add Program
+2026-09-18 10:54:19 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789709044971","startDate":"2026-09-18"}
+2026-09-18 10:54:19 [INFO] Entering program name: Playwright Automated Program 1789709044971
+2026-09-18 10:54:19 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 10:54:19 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 10:54:19 [INFO] Entering program start date: 2026-09-18
+2026-09-18 10:54:19 [INFO] Toggling "Assessment required"
+2026-09-18 10:54:20 [INFO] Saving program
+2026-09-18 10:54:21 [INFO] Searching program: Playwright Automated Program 1789709044971
+2026-09-18 10:54:22 [INFO] Validating program was created: Playwright Automated Program 1789709044971
+2026-09-18 10:54:22 [INFO] Opening program: Playwright Automated Program 1789709044971
+2026-09-18 10:54:23 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:54:25 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789709044971","startDate":"2026-09-18"}
+2026-09-18 10:54:25 [INFO] Entering topic name: Topic - Program Content Overview 1789709044971
+2026-09-18 10:54:26 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 10:54:26 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:54:26 [INFO] Saving topic
+2026-09-18 10:54:27 [INFO] Validating topic was created: Topic - Program Content Overview 1789709044971
+2026-09-18 10:54:27 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:54:27 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789709044971","startDate":"2026-09-18"}
+2026-09-18 10:54:27 [INFO] Entering topic name: Topic - Assessment Readiness 1789709044971
+2026-09-18 10:54:28 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 10:54:28 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:54:28 [INFO] Saving topic
+2026-09-18 10:54:29 [INFO] Validating topic was created: Topic - Assessment Readiness 1789709044971
+2026-09-18 10:54:29 [INFO] Opening topic: Topic - Program Content Overview 1789709044971
+2026-09-18 10:54:30 [INFO] Switching to Training Content tab
+2026-09-18 10:54:31 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:54:31 [INFO] Clicking Add Content
+2026-09-18 10:54:32 [INFO] Selecting content type: Pdf
+2026-09-18 10:54:33 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 10:54:33 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 10:54:33 [INFO] Saving training content
+2026-09-18 10:54:34 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 10:54:34 [INFO] Clicking Add Content
+2026-09-18 10:54:34 [INFO] Selecting content type: Youtube video link
+2026-09-18 10:54:35 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 10:54:35 [INFO] Entering content description: Program content video resource.
+2026-09-18 10:54:35 [INFO] Saving training content
+2026-09-18 10:54:35 [INFO] Switching to Assessment tab
+2026-09-18 10:54:36 [INFO] Clicking New question
+2026-09-18 10:54:37 [INFO] Selecting question type: Multiple Choice
+2026-09-18 10:54:38 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 10:54:38 [INFO] Clicking Next on the question form
+2026-09-18 10:54:38 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 10:54:39 [INFO] Adding another option row
+2026-09-18 10:54:39 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 10:54:39 [INFO] Clicking Done on the question form
+2026-09-18 10:54:40 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 10:54:40 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 10:54:41 [INFO] Entering questions-to-appear count: 1
+2026-09-18 10:54:42 [INFO] Saving Assessment settings
+2026-09-18 10:54:42 [INFO] Clicking Go Back
+2026-09-18 10:54:42 [INFO] Opening topic: Topic - Assessment Readiness 1789709044971
+2026-09-18 10:54:43 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:54:43 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 10:55:38 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:55:38 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 10:55:38 [INFO] Navigating to login page
+2026-09-18 10:55:42 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 10:55:43 [INFO] Validating dashboard
+2026-09-18 10:55:43 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 10:55:52 [INFO] Validating Manage Training page is loaded
+2026-09-18 10:55:56 [INFO] Clicking Add Program
+2026-09-18 10:55:57 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789709143856","startDate":"2026-09-18"}
+2026-09-18 10:55:57 [INFO] Entering program name: Playwright Automated Program 1789709143856
+2026-09-18 10:55:57 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 10:55:57 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 10:55:57 [INFO] Entering program start date: 2026-09-18
+2026-09-18 10:55:57 [INFO] Toggling "Assessment required"
+2026-09-18 10:55:57 [INFO] Saving program
+2026-09-18 10:55:58 [INFO] Searching program: Playwright Automated Program 1789709143856
+2026-09-18 10:55:59 [INFO] Validating program was created: Playwright Automated Program 1789709143856
+2026-09-18 10:55:59 [INFO] Opening program: Playwright Automated Program 1789709143856
+2026-09-18 10:56:00 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:56:03 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789709143856","startDate":"2026-09-18"}
+2026-09-18 10:56:03 [INFO] Entering topic name: Topic - Program Content Overview 1789709143856
+2026-09-18 10:56:03 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 10:56:04 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:56:04 [INFO] Saving topic
+2026-09-18 10:56:05 [INFO] Validating topic was created: Topic - Program Content Overview 1789709143856
+2026-09-18 10:56:05 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:56:05 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789709143857","startDate":"2026-09-18"}
+2026-09-18 10:56:05 [INFO] Entering topic name: Topic - Assessment Readiness 1789709143857
+2026-09-18 10:56:05 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 10:56:06 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:56:06 [INFO] Saving topic
+2026-09-18 10:56:07 [INFO] Validating topic was created: Topic - Assessment Readiness 1789709143857
+2026-09-18 10:56:07 [INFO] Opening topic: Topic - Program Content Overview 1789709143856
+2026-09-18 10:56:07 [INFO] Switching to Training Content tab
+2026-09-18 10:56:09 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:56:09 [INFO] Clicking Add Content
+2026-09-18 10:56:09 [INFO] Selecting content type: Pdf
+2026-09-18 10:56:10 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 10:56:10 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 10:56:10 [INFO] Saving training content
+2026-09-18 10:56:11 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 10:56:11 [INFO] Clicking Add Content
+2026-09-18 10:56:11 [INFO] Selecting content type: Youtube video link
+2026-09-18 10:56:12 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 10:56:12 [INFO] Entering content description: Program content video resource.
+2026-09-18 10:56:12 [INFO] Saving training content
+2026-09-18 10:56:13 [INFO] Switching to Assessment tab
+2026-09-18 10:56:13 [INFO] Clicking New question
+2026-09-18 10:56:14 [INFO] Selecting question type: Multiple Choice
+2026-09-18 10:56:15 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 10:56:15 [INFO] Clicking Next on the question form
+2026-09-18 10:56:15 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 10:56:16 [INFO] Adding another option row
+2026-09-18 10:56:16 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 10:56:16 [INFO] Clicking Done on the question form
+2026-09-18 10:56:17 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 10:56:17 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 10:56:17 [INFO] Entering questions-to-appear count: 1
+2026-09-18 10:56:18 [INFO] Saving Assessment settings
+2026-09-18 10:56:18 [INFO] Clicking Go Back
+2026-09-18 10:56:20 [INFO] Opening topic: Topic - Assessment Readiness 1789709143857
+2026-09-18 10:56:21 [INFO] Switching to Training Content tab
+2026-09-18 10:56:21 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:56:21 [INFO] Clicking Add Content
+2026-09-18 10:56:22 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:56:22 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 10:57:21 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:57:21 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 10:57:21 [INFO] Navigating to login page
+2026-09-18 10:57:25 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 10:57:27 [INFO] Validating dashboard
+2026-09-18 10:57:27 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 10:57:36 [INFO] Validating Manage Training page is loaded
+2026-09-18 10:57:39 [INFO] Clicking Add Program
+2026-09-18 10:57:40 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789709247757","startDate":"2026-09-18"}
+2026-09-18 10:57:40 [INFO] Entering program name: Playwright Automated Program 1789709247757
+2026-09-18 10:57:40 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 10:57:40 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 10:57:41 [INFO] Entering program start date: 2026-09-18
+2026-09-18 10:57:41 [INFO] Toggling "Assessment required"
+2026-09-18 10:57:41 [INFO] Saving program
+2026-09-18 10:57:42 [INFO] Searching program: Playwright Automated Program 1789709247757
+2026-09-18 10:57:43 [INFO] Validating program was created: Playwright Automated Program 1789709247757
+2026-09-18 10:57:43 [INFO] Opening program: Playwright Automated Program 1789709247757
+2026-09-18 10:57:44 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:57:47 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789709247758","startDate":"2026-09-18"}
+2026-09-18 10:57:47 [INFO] Entering topic name: Topic - Program Content Overview 1789709247758
+2026-09-18 10:57:47 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 10:57:47 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:57:48 [INFO] Saving topic
+2026-09-18 10:57:49 [INFO] Validating topic was created: Topic - Program Content Overview 1789709247758
+2026-09-18 10:57:49 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:57:49 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789709247758","startDate":"2026-09-18"}
+2026-09-18 10:57:49 [INFO] Entering topic name: Topic - Assessment Readiness 1789709247758
+2026-09-18 10:57:49 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 10:57:50 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:57:50 [INFO] Saving topic
+2026-09-18 10:57:51 [INFO] Validating topic was created: Topic - Assessment Readiness 1789709247758
+2026-09-18 10:57:51 [INFO] Opening topic: Topic - Program Content Overview 1789709247758
+2026-09-18 10:57:51 [INFO] Switching to Training Content tab
+2026-09-18 10:57:54 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:57:54 [INFO] Clicking Add Content
+2026-09-18 10:57:54 [INFO] Selecting content type: Pdf
+2026-09-18 10:57:55 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 10:57:55 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 10:57:55 [INFO] Saving training content
+2026-09-18 10:57:56 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 10:57:56 [INFO] Clicking Add Content
+2026-09-18 10:57:56 [INFO] Selecting content type: Youtube video link
+2026-09-18 10:57:57 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 10:57:57 [INFO] Entering content description: Program content video resource.
+2026-09-18 10:57:57 [INFO] Saving training content
+2026-09-18 10:57:57 [INFO] Switching to Assessment tab
+2026-09-18 10:57:58 [INFO] Clicking New question
+2026-09-18 10:57:59 [INFO] Selecting question type: Multiple Choice
+2026-09-18 10:58:00 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 10:58:00 [INFO] Clicking Next on the question form
+2026-09-18 10:58:00 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 10:58:01 [INFO] Adding another option row
+2026-09-18 10:58:01 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 10:58:01 [INFO] Clicking Done on the question form
+2026-09-18 10:58:03 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 10:58:03 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 10:58:03 [INFO] Entering questions-to-appear count: 1
+2026-09-18 10:58:04 [INFO] Saving Assessment settings
+2026-09-18 10:58:04 [INFO] Clicking Go Back
+2026-09-18 10:58:06 [INFO] Opening topic: Topic - Assessment Readiness 1789709247758
+2026-09-18 10:58:06 [INFO] Switching to Training Content tab
+2026-09-18 10:58:07 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:58:07 [INFO] Clicking Add Content
+2026-09-18 10:58:08 [INFO] Selecting content type: Pdf
+2026-09-18 10:58:08 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 10:58:09 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 10:58:09 [INFO] Saving training content
+2026-09-18 10:58:09 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 10:58:09 [INFO] Clicking Add Content
+2026-09-18 10:58:10 [INFO] Selecting content type: Youtube video link
+2026-09-18 10:58:10 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 10:58:10 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 10:58:11 [INFO] Saving training content
+2026-09-18 10:58:11 [INFO] Switching to Prerequisite tab
+2026-09-18 10:58:12 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789709247758
+2026-09-18 10:58:12 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789709247758
+2026-09-18 10:58:12 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 10:58:13 [INFO] Switching to Assessment tab
+2026-09-18 10:58:29 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:58:29 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 10:59:10 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 10:59:10 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 10:59:10 [INFO] Navigating to login page
+2026-09-18 10:59:14 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 10:59:15 [INFO] Validating dashboard
+2026-09-18 10:59:15 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 10:59:25 [INFO] Validating Manage Training page is loaded
+2026-09-18 10:59:29 [INFO] Clicking Add Program
+2026-09-18 10:59:29 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789709355882","startDate":"2026-09-18"}
+2026-09-18 10:59:29 [INFO] Entering program name: Playwright Automated Program 1789709355882
+2026-09-18 10:59:30 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 10:59:30 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 10:59:30 [INFO] Entering program start date: 2026-09-18
+2026-09-18 10:59:30 [INFO] Toggling "Assessment required"
+2026-09-18 10:59:30 [INFO] Saving program
+2026-09-18 10:59:31 [INFO] Searching program: Playwright Automated Program 1789709355882
+2026-09-18 10:59:32 [INFO] Validating program was created: Playwright Automated Program 1789709355882
+2026-09-18 10:59:34 [INFO] Opening program: Playwright Automated Program 1789709355882
+2026-09-18 10:59:35 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:59:38 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789709355883","startDate":"2026-09-18"}
+2026-09-18 10:59:38 [INFO] Entering topic name: Topic - Program Content Overview 1789709355883
+2026-09-18 10:59:38 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 10:59:38 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:59:38 [INFO] Saving topic
+2026-09-18 10:59:40 [INFO] Validating topic was created: Topic - Program Content Overview 1789709355883
+2026-09-18 10:59:40 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 10:59:40 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789709355883","startDate":"2026-09-18"}
+2026-09-18 10:59:40 [INFO] Entering topic name: Topic - Assessment Readiness 1789709355883
+2026-09-18 10:59:40 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 10:59:41 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 10:59:41 [INFO] Saving topic
+2026-09-18 10:59:42 [INFO] Validating topic was created: Topic - Assessment Readiness 1789709355883
+2026-09-18 10:59:42 [INFO] Opening topic: Topic - Program Content Overview 1789709355883
+2026-09-18 10:59:42 [INFO] Switching to Training Content tab
+2026-09-18 10:59:45 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:59:45 [INFO] Clicking Add Content
+2026-09-18 10:59:45 [INFO] Selecting content type: Pdf
+2026-09-18 10:59:46 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 10:59:46 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 10:59:46 [INFO] Saving training content
+2026-09-18 10:59:47 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 10:59:47 [INFO] Clicking Add Content
+2026-09-18 10:59:47 [INFO] Selecting content type: Youtube video link
+2026-09-18 10:59:48 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 10:59:48 [INFO] Entering content description: Program content video resource.
+2026-09-18 10:59:48 [INFO] Saving training content
+2026-09-18 10:59:48 [INFO] Switching to Assessment tab
+2026-09-18 10:59:49 [INFO] Clicking New question
+2026-09-18 10:59:50 [INFO] Selecting question type: Multiple Choice
+2026-09-18 10:59:51 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 10:59:51 [INFO] Clicking Next on the question form
+2026-09-18 10:59:51 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 10:59:52 [INFO] Adding another option row
+2026-09-18 10:59:52 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 10:59:52 [INFO] Clicking Done on the question form
+2026-09-18 10:59:53 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 10:59:53 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 10:59:53 [INFO] Entering questions-to-appear count: 1
+2026-09-18 10:59:54 [INFO] Saving Assessment settings
+2026-09-18 10:59:54 [INFO] Clicking Go Back
+2026-09-18 10:59:56 [INFO] Opening topic: Topic - Assessment Readiness 1789709355883
+2026-09-18 10:59:57 [INFO] Switching to Training Content tab
+2026-09-18 10:59:58 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 10:59:58 [INFO] Clicking Add Content
+2026-09-18 10:59:59 [INFO] Selecting content type: Pdf
+2026-09-18 10:59:59 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 10:59:59 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 10:59:59 [INFO] Saving training content
+2026-09-18 11:00:00 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 11:00:00 [INFO] Clicking Add Content
+2026-09-18 11:00:00 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:00:01 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:00:01 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 11:00:01 [INFO] Saving training content
+2026-09-18 11:00:02 [INFO] Switching to Prerequisite tab
+2026-09-18 11:00:03 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789709355883
+2026-09-18 11:00:03 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789709355883
+2026-09-18 11:00:03 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 11:00:03 [INFO] Switching to Assessment tab
+2026-09-18 11:00:19 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:00:19 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 11:01:02 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:01:02 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 11:01:02 [INFO] Navigating to login page
+2026-09-18 11:01:06 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 11:01:08 [INFO] Validating dashboard
+2026-09-18 11:01:08 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 11:01:16 [INFO] Validating Manage Training page is loaded
+2026-09-18 11:01:20 [INFO] Clicking Add Program
+2026-09-18 11:01:21 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789709468164","startDate":"2026-09-18"}
+2026-09-18 11:01:21 [INFO] Entering program name: Playwright Automated Program 1789709468164
+2026-09-18 11:01:21 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 11:01:21 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 11:01:21 [INFO] Entering program start date: 2026-09-18
+2026-09-18 11:01:21 [INFO] Toggling "Assessment required"
+2026-09-18 11:01:21 [INFO] Saving program
+2026-09-18 11:01:23 [INFO] Searching program: Playwright Automated Program 1789709468164
+2026-09-18 11:01:24 [INFO] Validating program was created: Playwright Automated Program 1789709468164
+2026-09-18 11:01:24 [INFO] Opening program: Playwright Automated Program 1789709468164
+2026-09-18 11:01:25 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:01:28 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789709468164","startDate":"2026-09-18"}
+2026-09-18 11:01:28 [INFO] Entering topic name: Topic - Program Content Overview 1789709468164
+2026-09-18 11:01:28 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 11:01:28 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:01:28 [INFO] Saving topic
+2026-09-18 11:01:29 [INFO] Validating topic was created: Topic - Program Content Overview 1789709468164
+2026-09-18 11:01:29 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:01:30 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789709468164","startDate":"2026-09-18"}
+2026-09-18 11:01:30 [INFO] Entering topic name: Topic - Assessment Readiness 1789709468164
+2026-09-18 11:01:30 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 11:01:30 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:01:30 [INFO] Saving topic
+2026-09-18 11:01:31 [INFO] Validating topic was created: Topic - Assessment Readiness 1789709468164
+2026-09-18 11:01:31 [INFO] Opening topic: Topic - Program Content Overview 1789709468164
+2026-09-18 11:01:32 [INFO] Switching to Training Content tab
+2026-09-18 11:01:34 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:01:34 [INFO] Clicking Add Content
+2026-09-18 11:01:35 [INFO] Selecting content type: Pdf
+2026-09-18 11:01:35 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:01:36 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 11:01:36 [INFO] Saving training content
+2026-09-18 11:01:36 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 11:01:36 [INFO] Clicking Add Content
+2026-09-18 11:01:37 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:01:37 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:01:37 [INFO] Entering content description: Program content video resource.
+2026-09-18 11:01:38 [INFO] Saving training content
+2026-09-18 11:01:38 [INFO] Switching to Assessment tab
+2026-09-18 11:01:39 [INFO] Clicking New question
+2026-09-18 11:01:39 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:01:40 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 11:01:40 [INFO] Clicking Next on the question form
+2026-09-18 11:01:41 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 11:01:41 [INFO] Adding another option row
+2026-09-18 11:01:42 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 11:01:42 [INFO] Clicking Done on the question form
+2026-09-18 11:01:43 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 11:01:43 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:01:43 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:01:44 [INFO] Saving Assessment settings
+2026-09-18 11:01:44 [INFO] Clicking Go Back
+2026-09-18 11:01:46 [INFO] Opening topic: Topic - Assessment Readiness 1789709468164
+2026-09-18 11:01:47 [INFO] Switching to Training Content tab
+2026-09-18 11:01:48 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:01:48 [INFO] Clicking Add Content
+2026-09-18 11:01:50 [INFO] Selecting content type: Pdf
+2026-09-18 11:01:50 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:01:50 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 11:01:50 [INFO] Saving training content
+2026-09-18 11:01:51 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 11:01:51 [INFO] Clicking Add Content
+2026-09-18 11:01:52 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:01:52 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:01:52 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 11:01:53 [INFO] Saving training content
+2026-09-18 11:01:53 [INFO] Switching to Prerequisite tab
+2026-09-18 11:01:54 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789709468164
+2026-09-18 11:01:54 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789709468164
+2026-09-18 11:01:54 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 11:02:05 [INFO] Switching to Assessment tab
+2026-09-18 11:02:21 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:02:21 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 11:03:08 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:03:08 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 11:03:08 [INFO] Navigating to login page
+2026-09-18 11:03:12 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 11:03:14 [INFO] Validating dashboard
+2026-09-18 11:03:14 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 11:03:23 [INFO] Validating Manage Training page is loaded
+2026-09-18 11:03:27 [INFO] Clicking Add Program
+2026-09-18 11:03:28 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789709594399","startDate":"2026-09-18"}
+2026-09-18 11:03:28 [INFO] Entering program name: Playwright Automated Program 1789709594399
+2026-09-18 11:03:28 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 11:03:28 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 11:03:28 [INFO] Entering program start date: 2026-09-18
+2026-09-18 11:03:28 [INFO] Toggling "Assessment required"
+2026-09-18 11:03:28 [INFO] Saving program
+2026-09-18 11:03:30 [INFO] Searching program: Playwright Automated Program 1789709594399
+2026-09-18 11:03:31 [INFO] Validating program was created: Playwright Automated Program 1789709594399
+2026-09-18 11:03:31 [INFO] Opening program: Playwright Automated Program 1789709594399
+2026-09-18 11:03:32 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:03:35 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789709594400","startDate":"2026-09-18"}
+2026-09-18 11:03:35 [INFO] Entering topic name: Topic - Program Content Overview 1789709594400
+2026-09-18 11:03:35 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 11:03:35 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:03:35 [INFO] Saving topic
+2026-09-18 11:03:36 [INFO] Validating topic was created: Topic - Program Content Overview 1789709594400
+2026-09-18 11:03:37 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:03:37 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789709594400","startDate":"2026-09-18"}
+2026-09-18 11:03:37 [INFO] Entering topic name: Topic - Assessment Readiness 1789709594400
+2026-09-18 11:03:37 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 11:03:37 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:03:38 [INFO] Saving topic
+2026-09-18 11:03:39 [INFO] Validating topic was created: Topic - Assessment Readiness 1789709594400
+2026-09-18 11:03:39 [INFO] Opening topic: Topic - Program Content Overview 1789709594400
+2026-09-18 11:03:39 [INFO] Switching to Training Content tab
+2026-09-18 11:03:42 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:03:42 [INFO] Clicking Add Content
+2026-09-18 11:03:42 [INFO] Selecting content type: Pdf
+2026-09-18 11:03:43 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:03:43 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 11:03:43 [INFO] Saving training content
+2026-09-18 11:03:44 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 11:03:44 [INFO] Clicking Add Content
+2026-09-18 11:03:44 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:03:45 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:03:45 [INFO] Entering content description: Program content video resource.
+2026-09-18 11:03:45 [INFO] Saving training content
+2026-09-18 11:03:45 [INFO] Switching to Assessment tab
+2026-09-18 11:03:46 [INFO] Clicking New question
+2026-09-18 11:03:47 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:03:47 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 11:03:47 [INFO] Clicking Next on the question form
+2026-09-18 11:03:48 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 11:03:48 [INFO] Adding another option row
+2026-09-18 11:03:49 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 11:03:49 [INFO] Clicking Done on the question form
+2026-09-18 11:03:50 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 11:03:50 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:03:50 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:03:51 [INFO] Saving Assessment settings
+2026-09-18 11:03:51 [INFO] Clicking Go Back
+2026-09-18 11:03:53 [INFO] Opening topic: Topic - Assessment Readiness 1789709594400
+2026-09-18 11:03:54 [INFO] Switching to Training Content tab
+2026-09-18 11:03:55 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:03:55 [INFO] Clicking Add Content
+2026-09-18 11:03:55 [INFO] Selecting content type: Pdf
+2026-09-18 11:03:56 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:03:56 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 11:03:56 [INFO] Saving training content
+2026-09-18 11:03:56 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 11:03:56 [INFO] Clicking Add Content
+2026-09-18 11:03:57 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:03:57 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:03:58 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 11:03:58 [INFO] Saving training content
+2026-09-18 11:03:58 [INFO] Switching to Prerequisite tab
+2026-09-18 11:03:59 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789709594400
+2026-09-18 11:04:00 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789709594400
+2026-09-18 11:04:00 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 11:04:01 [INFO] Switching to Assessment tab
+2026-09-18 11:04:02 [INFO] Clicking New question
+2026-09-18 11:04:02 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:04:03 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-18 11:04:03 [INFO] Clicking Next on the question form
+2026-09-18 11:04:03 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-18 11:04:04 [INFO] Adding another option row
+2026-09-18 11:04:04 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-18 11:04:04 [INFO] Clicking Done on the question form
+2026-09-18 11:04:05 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-18 11:04:05 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:04:06 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:04:07 [INFO] Saving Assessment settings
+2026-09-18 11:04:07 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-18 11:04:08 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:04:08 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 11:26:42 [INFO] Starting test: Create student and validate via search successfully
+2026-09-18 11:26:42 [INFO] ===== Admissions Test Execution Started =====
+2026-09-18 11:26:42 [INFO] Navigating to login page
+2026-09-18 11:26:47 [INFO] Logging in with user: oceanic.admin@yopmail.com
+2026-09-18 11:28:17 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:28:17 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 11:28:17 [INFO] Navigating to login page
+2026-09-18 11:28:23 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 11:28:25 [INFO] Validating dashboard
+2026-09-18 11:28:25 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 11:28:43 [INFO] Validating Manage Training page is loaded
+2026-09-18 11:28:47 [INFO] Clicking Add Program
+2026-09-18 11:28:47 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789711105450","startDate":"2026-09-18"}
+2026-09-18 11:28:47 [INFO] Entering program name: Playwright Automated Program 1789711105450
+2026-09-18 11:28:48 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 11:28:48 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 11:28:48 [INFO] Entering program start date: 2026-09-18
+2026-09-18 11:28:48 [INFO] Toggling "Assessment required"
+2026-09-18 11:28:48 [INFO] Saving program
+2026-09-18 11:28:49 [INFO] Searching program: Playwright Automated Program 1789711105450
+2026-09-18 11:28:50 [INFO] Validating program was created: Playwright Automated Program 1789711105450
+2026-09-18 11:28:51 [INFO] Opening program: Playwright Automated Program 1789711105450
+2026-09-18 11:28:52 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:28:56 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789711105451","startDate":"2026-09-18"}
+2026-09-18 11:28:56 [INFO] Entering topic name: Topic - Program Content Overview 1789711105451
+2026-09-18 11:28:56 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 11:28:56 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:28:56 [INFO] Saving topic
+2026-09-18 11:28:57 [INFO] Validating topic was created: Topic - Program Content Overview 1789711105451
+2026-09-18 11:28:57 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:28:58 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789711105451","startDate":"2026-09-18"}
+2026-09-18 11:28:58 [INFO] Entering topic name: Topic - Assessment Readiness 1789711105451
+2026-09-18 11:28:58 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 11:28:58 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:28:58 [INFO] Saving topic
+2026-09-18 11:28:59 [INFO] Validating topic was created: Topic - Assessment Readiness 1789711105451
+2026-09-18 11:28:59 [INFO] Opening topic: Topic - Program Content Overview 1789711105451
+2026-09-18 11:29:00 [INFO] Switching to Training Content tab
+2026-09-18 11:29:03 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:29:03 [INFO] Clicking Add Content
+2026-09-18 11:29:04 [INFO] Selecting content type: Pdf
+2026-09-18 11:29:04 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:29:04 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 11:29:05 [INFO] Saving training content
+2026-09-18 11:29:05 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 11:29:05 [INFO] Clicking Add Content
+2026-09-18 11:29:06 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:29:06 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:29:06 [INFO] Entering content description: Program content video resource.
+2026-09-18 11:29:06 [INFO] Saving training content
+2026-09-18 11:29:07 [INFO] Switching to Assessment tab
+2026-09-18 11:29:08 [INFO] Clicking New question
+2026-09-18 11:29:08 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:29:09 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 11:29:09 [INFO] Clicking Next on the question form
+2026-09-18 11:29:09 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 11:29:11 [INFO] Adding another option row
+2026-09-18 11:29:11 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 11:29:11 [INFO] Clicking Done on the question form
+2026-09-18 11:29:12 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 11:29:12 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:29:12 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:29:13 [INFO] Saving Assessment settings
+2026-09-18 11:29:13 [INFO] Clicking Go Back
+2026-09-18 11:29:16 [INFO] Opening topic: Topic - Assessment Readiness 1789711105451
+2026-09-18 11:29:17 [INFO] Switching to Training Content tab
+2026-09-18 11:29:19 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:29:19 [INFO] Clicking Add Content
+2026-09-18 11:29:20 [INFO] Selecting content type: Pdf
+2026-09-18 11:29:20 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:29:20 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 11:29:21 [INFO] Saving training content
+2026-09-18 11:29:21 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 11:29:21 [INFO] Clicking Add Content
+2026-09-18 11:29:22 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:29:22 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:29:22 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 11:29:22 [INFO] Saving training content
+2026-09-18 11:29:23 [INFO] Switching to Prerequisite tab
+2026-09-18 11:29:24 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789711105451
+2026-09-18 11:29:24 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789711105451
+2026-09-18 11:29:24 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 11:29:25 [INFO] Switching to Assessment tab
+2026-09-18 11:29:26 [INFO] Clicking New question
+2026-09-18 11:29:27 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:29:27 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-18 11:29:28 [INFO] Clicking Next on the question form
+2026-09-18 11:29:28 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-18 11:29:29 [INFO] Adding another option row
+2026-09-18 11:29:29 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-18 11:29:29 [INFO] Clicking Done on the question form
+2026-09-18 11:29:30 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-18 11:29:30 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:29:30 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:29:31 [INFO] Saving Assessment settings
+2026-09-18 11:29:32 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-18 11:29:32 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:29:32 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 11:48:43 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:48:43 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 11:48:43 [INFO] Navigating to login page
+2026-09-18 11:48:48 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 11:48:50 [INFO] Validating dashboard
+2026-09-18 11:48:50 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 11:49:00 [INFO] Validating Manage Training page is loaded
+2026-09-18 11:49:04 [INFO] Clicking Add Program
+2026-09-18 11:49:04 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789712330048","startDate":"2026-09-18"}
+2026-09-18 11:49:04 [INFO] Entering program name: Playwright Automated Program 1789712330048
+2026-09-18 11:49:05 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 11:49:05 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 11:49:05 [INFO] Entering program start date: 2026-09-18
+2026-09-18 11:49:05 [INFO] Toggling "Assessment required"
+2026-09-18 11:49:05 [INFO] Saving program
+2026-09-18 11:49:06 [INFO] Searching program: Playwright Automated Program 1789712330048
+2026-09-18 11:49:07 [INFO] Validating program was created: Playwright Automated Program 1789712330048
+2026-09-18 11:49:08 [INFO] Opening program: Playwright Automated Program 1789712330048
+2026-09-18 11:49:08 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:49:12 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789712330048","startDate":"2026-09-18"}
+2026-09-18 11:49:12 [INFO] Entering topic name: Topic - Program Content Overview 1789712330048
+2026-09-18 11:49:12 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 11:49:12 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:49:12 [INFO] Saving topic
+2026-09-18 11:49:13 [INFO] Validating topic was created: Topic - Program Content Overview 1789712330048
+2026-09-18 11:49:13 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:49:14 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789712330048","startDate":"2026-09-18"}
+2026-09-18 11:49:14 [INFO] Entering topic name: Topic - Assessment Readiness 1789712330048
+2026-09-18 11:49:14 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 11:49:14 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:49:14 [INFO] Saving topic
+2026-09-18 11:49:15 [INFO] Validating topic was created: Topic - Assessment Readiness 1789712330048
+2026-09-18 11:49:15 [INFO] Opening topic: Topic - Program Content Overview 1789712330048
+2026-09-18 11:49:16 [INFO] Switching to Training Content tab
+2026-09-18 11:49:19 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:49:19 [INFO] Clicking Add Content
+2026-09-18 11:49:19 [INFO] Selecting content type: Pdf
+2026-09-18 11:49:19 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:49:19 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 11:49:20 [INFO] Saving training content
+2026-09-18 11:49:20 [INFO] Activating training content: Program content PDF resource.
+2026-09-18 11:49:21 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 11:49:21 [INFO] Clicking Add Content
+2026-09-18 11:49:22 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:49:22 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:49:22 [INFO] Entering content description: Program content video resource.
+2026-09-18 11:49:22 [INFO] Saving training content
+2026-09-18 11:49:23 [INFO] Activating training content: Program content video resource.
+2026-09-18 11:49:24 [INFO] Switching to Assessment tab
+2026-09-18 11:49:25 [INFO] Clicking New question
+2026-09-18 11:49:25 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:49:27 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 11:49:27 [INFO] Clicking Next on the question form
+2026-09-18 11:49:27 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 11:49:28 [INFO] Adding another option row
+2026-09-18 11:49:28 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 11:49:28 [INFO] Clicking Done on the question form
+2026-09-18 11:49:29 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 11:49:29 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:49:29 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:49:30 [INFO] Saving Assessment settings
+2026-09-18 11:49:30 [INFO] Clicking Go Back
+2026-09-18 11:49:33 [INFO] Opening topic: Topic - Assessment Readiness 1789712330048
+2026-09-18 11:49:34 [INFO] Switching to Training Content tab
+2026-09-18 11:49:35 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:49:35 [INFO] Clicking Add Content
+2026-09-18 11:49:35 [INFO] Selecting content type: Pdf
+2026-09-18 11:49:36 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:49:36 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 11:49:36 [INFO] Saving training content
+2026-09-18 11:49:37 [INFO] Activating training content: Assessment readiness PDF resource.
+2026-09-18 11:49:38 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 11:49:38 [INFO] Clicking Add Content
+2026-09-18 11:49:38 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:49:39 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:49:39 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 11:49:39 [INFO] Saving training content
+2026-09-18 11:49:39 [INFO] Activating training content: Assessment readiness video resource.
+2026-09-18 11:49:40 [INFO] Switching to Prerequisite tab
+2026-09-18 11:49:42 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789712330048
+2026-09-18 11:49:42 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789712330048
+2026-09-18 11:49:42 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 11:49:43 [INFO] Switching to Assessment tab
+2026-09-18 11:49:44 [INFO] Clicking New question
+2026-09-18 11:49:44 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:49:45 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-18 11:49:45 [INFO] Clicking Next on the question form
+2026-09-18 11:49:45 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-18 11:49:46 [INFO] Adding another option row
+2026-09-18 11:49:46 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-18 11:49:46 [INFO] Clicking Done on the question form
+2026-09-18 11:49:47 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-18 11:49:47 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:49:47 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:49:48 [INFO] Saving Assessment settings
+2026-09-18 11:49:49 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-18 11:49:49 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:49:49 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 11:50:37 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:50:37 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 11:50:37 [INFO] Navigating to login page
+2026-09-18 11:50:41 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 11:50:43 [INFO] Validating dashboard
+2026-09-18 11:50:43 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 11:50:50 [INFO] Validating Manage Training page is loaded
+2026-09-18 11:50:55 [INFO] Clicking Add Program
+2026-09-18 11:50:55 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789712443267","startDate":"2026-09-18"}
+2026-09-18 11:50:55 [INFO] Entering program name: Playwright Automated Program 1789712443267
+2026-09-18 11:50:56 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 11:50:56 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 11:50:56 [INFO] Entering program start date: 2026-09-18
+2026-09-18 11:50:56 [INFO] Toggling "Assessment required"
+2026-09-18 11:50:56 [INFO] Saving program
+2026-09-18 11:50:57 [INFO] Searching program: Playwright Automated Program 1789712443267
+2026-09-18 11:50:58 [INFO] Validating program was created: Playwright Automated Program 1789712443267
+2026-09-18 11:50:58 [INFO] Opening program: Playwright Automated Program 1789712443267
+2026-09-18 11:51:00 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:51:03 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789712443267","startDate":"2026-09-18"}
+2026-09-18 11:51:03 [INFO] Entering topic name: Topic - Program Content Overview 1789712443267
+2026-09-18 11:51:03 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 11:51:03 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:51:03 [INFO] Saving topic
+2026-09-18 11:51:04 [INFO] Validating topic was created: Topic - Program Content Overview 1789712443267
+2026-09-18 11:51:04 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 11:51:05 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789712443267","startDate":"2026-09-18"}
+2026-09-18 11:51:05 [INFO] Entering topic name: Topic - Assessment Readiness 1789712443267
+2026-09-18 11:51:05 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 11:51:05 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 11:51:05 [INFO] Saving topic
+2026-09-18 11:51:06 [INFO] Validating topic was created: Topic - Assessment Readiness 1789712443267
+2026-09-18 11:51:06 [INFO] Opening topic: Topic - Program Content Overview 1789712443267
+2026-09-18 11:51:07 [INFO] Switching to Training Content tab
+2026-09-18 11:51:10 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:51:10 [INFO] Clicking Add Content
+2026-09-18 11:51:10 [INFO] Selecting content type: Pdf
+2026-09-18 11:51:11 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:51:11 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 11:51:11 [INFO] Saving training content
+2026-09-18 11:51:11 [INFO] Activating training content: Program content PDF resource.
+2026-09-18 11:51:12 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}
+2026-09-18 11:51:12 [INFO] Clicking Add Content
+2026-09-18 11:51:14 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:51:14 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:51:14 [INFO] Entering content description: Program content video resource.
+2026-09-18 11:51:14 [INFO] Saving training content
+2026-09-18 11:51:15 [INFO] Activating training content: Program content video resource.
+2026-09-18 11:51:16 [INFO] Switching to Assessment tab
+2026-09-18 11:51:18 [INFO] Clicking New question
+2026-09-18 11:51:18 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:51:19 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 11:51:19 [INFO] Clicking Next on the question form
+2026-09-18 11:51:19 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 11:51:20 [INFO] Adding another option row
+2026-09-18 11:51:20 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 11:51:20 [INFO] Clicking Done on the question form
+2026-09-18 11:51:21 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 11:51:21 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:51:21 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:51:22 [INFO] Saving Assessment settings
+2026-09-18 11:51:23 [INFO] Clicking Go Back
+2026-09-18 11:51:26 [INFO] Opening topic: Topic - Assessment Readiness 1789712443267
+2026-09-18 11:51:26 [INFO] Switching to Training Content tab
+2026-09-18 11:51:27 [INFO] Adding Pdf training content: {"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 11:51:27 [INFO] Clicking Add Content
+2026-09-18 11:51:27 [INFO] Selecting content type: Pdf
+2026-09-18 11:51:28 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 11:51:28 [INFO] Entering content description: Assessment readiness PDF resource.
+2026-09-18 11:51:28 [INFO] Saving training content
+2026-09-18 11:51:29 [INFO] Activating training content: Assessment readiness PDF resource.
+2026-09-18 11:51:30 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 11:51:30 [INFO] Clicking Add Content
+2026-09-18 11:51:31 [INFO] Selecting content type: Youtube video link
+2026-09-18 11:51:32 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 11:51:32 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 11:51:32 [INFO] Saving training content
+2026-09-18 11:51:32 [INFO] Activating training content: Assessment readiness video resource.
+2026-09-18 11:51:33 [INFO] Switching to Prerequisite tab
+2026-09-18 11:51:35 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789712443267
+2026-09-18 11:51:35 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789712443267
+2026-09-18 11:51:35 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 11:51:36 [INFO] Switching to Assessment tab
+2026-09-18 11:51:37 [INFO] Clicking New question
+2026-09-18 11:51:37 [INFO] Selecting question type: Multiple Choice
+2026-09-18 11:51:38 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-18 11:51:38 [INFO] Clicking Next on the question form
+2026-09-18 11:51:38 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-18 11:51:39 [INFO] Adding another option row
+2026-09-18 11:51:39 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-18 11:51:39 [INFO] Clicking Done on the question form
+2026-09-18 11:51:40 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-18 11:51:40 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 11:51:40 [INFO] Entering questions-to-appear count: 1
+2026-09-18 11:51:41 [INFO] Saving Assessment settings
+2026-09-18 11:51:42 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-18 11:51:42 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 11:51:42 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 12:18:22 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 12:18:22 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 12:18:22 [INFO] Navigating to login page
+2026-09-18 12:18:28 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 12:18:29 [INFO] Validating dashboard
+2026-09-18 12:18:29 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 12:18:40 [INFO] Validating Manage Training page is loaded
+2026-09-18 12:18:45 [INFO] Clicking Add Program
+2026-09-18 12:18:45 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789714109958","startDate":"2026-09-18"}
+2026-09-18 12:18:45 [INFO] Entering program name: Playwright Automated Program 1789714109958
+2026-09-18 12:18:46 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 12:18:46 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 12:18:46 [INFO] Entering program start date: 2026-09-18
+2026-09-18 12:18:46 [INFO] Toggling "Assessment required"
+2026-09-18 12:18:46 [INFO] Saving program
+2026-09-18 12:18:47 [INFO] Searching program: Playwright Automated Program 1789714109958
+2026-09-18 12:18:48 [INFO] Validating program was created: Playwright Automated Program 1789714109958
+2026-09-18 12:18:49 [INFO] Opening program: Playwright Automated Program 1789714109958
+2026-09-18 12:18:51 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 12:18:55 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789714109958","startDate":"2026-09-18"}
+2026-09-18 12:18:55 [INFO] Entering topic name: Topic - Program Content Overview 1789714109958
+2026-09-18 12:18:55 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 12:18:55 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 12:18:55 [INFO] Saving topic
+2026-09-18 12:18:56 [INFO] Validating topic was created: Topic - Program Content Overview 1789714109958
+2026-09-18 12:18:56 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 12:18:57 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789714109958","startDate":"2026-09-18"}
+2026-09-18 12:18:57 [INFO] Entering topic name: Topic - Assessment Readiness 1789714109958
+2026-09-18 12:18:57 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 12:18:57 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 12:18:57 [INFO] Saving topic
+2026-09-18 12:18:58 [INFO] Validating topic was created: Topic - Assessment Readiness 1789714109958
+2026-09-18 12:18:58 [INFO] Opening topic: Topic - Program Content Overview 1789714109958
+2026-09-18 12:18:59 [INFO] Switching to Training Content tab
+2026-09-18 12:19:02 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 12:19:02 [INFO] Clicking Add Content
+2026-09-18 12:19:03 [INFO] Selecting content type: Pdf
+2026-09-18 12:19:03 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 12:19:04 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 12:19:04 [INFO] Saving training content
+2026-09-18 12:19:04 [INFO] Activating training content: Program content PDF resource.
+2026-09-18 12:19:05 [INFO] Switching to Assessment tab
+2026-09-18 12:19:07 [INFO] Clicking New question
+2026-09-18 12:19:08 [INFO] Selecting question type: Multiple Choice
+2026-09-18 12:19:08 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 12:19:09 [INFO] Clicking Next on the question form
+2026-09-18 12:19:09 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 12:19:10 [INFO] Adding another option row
+2026-09-18 12:19:10 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 12:19:10 [INFO] Clicking Done on the question form
+2026-09-18 12:19:11 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 12:19:11 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 12:19:11 [INFO] Entering questions-to-appear count: 1
+2026-09-18 12:19:12 [INFO] Saving Assessment settings
+2026-09-18 12:19:13 [INFO] Clicking Go Back
+2026-09-18 12:19:16 [INFO] Opening topic: Topic - Assessment Readiness 1789714109958
+2026-09-18 12:19:17 [INFO] Switching to Training Content tab
+2026-09-18 12:19:19 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 12:19:19 [INFO] Clicking Add Content
+2026-09-18 12:19:19 [INFO] Selecting content type: Youtube video link
+2026-09-18 12:19:20 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 12:19:20 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 12:19:20 [INFO] Saving training content
+2026-09-18 12:19:20 [INFO] Activating training content: Assessment readiness video resource.
+2026-09-18 12:19:22 [INFO] Switching to Prerequisite tab
+2026-09-18 12:19:24 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789714109958
+2026-09-18 12:19:24 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789714109958
+2026-09-18 12:19:25 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 12:19:26 [INFO] Switching to Assessment tab
+2026-09-18 12:19:27 [INFO] Clicking New question
+2026-09-18 12:19:27 [INFO] Selecting question type: Multiple Choice
+2026-09-18 12:19:28 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-18 12:19:28 [INFO] Clicking Next on the question form
+2026-09-18 12:19:28 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-18 12:19:30 [INFO] Adding another option row
+2026-09-18 12:19:30 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-18 12:19:30 [INFO] Clicking Done on the question form
+2026-09-18 12:19:31 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-18 12:19:31 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 12:19:32 [INFO] Entering questions-to-appear count: 1
+2026-09-18 12:19:33 [INFO] Saving Assessment settings
+2026-09-18 12:19:33 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-18 12:19:33 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 12:19:33 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 14:33:01 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 14:33:01 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 14:33:01 [INFO] Navigating to login page
+2026-09-18 14:33:06 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 14:33:07 [INFO] Validating dashboard
+2026-09-18 14:33:08 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 14:33:27 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 14:33:27 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-18 14:33:44 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 14:33:44 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-18 14:33:44 [INFO] Navigating to login page
+2026-09-18 14:33:49 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-18 14:33:50 [INFO] Validating dashboard
+2026-09-18 14:33:50 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-18 14:33:59 [INFO] Validating Manage Training page is loaded
+2026-09-18 14:34:03 [INFO] Clicking Add Program
+2026-09-18 14:34:04 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1789722230634","startDate":"2026-09-18"}
+2026-09-18 14:34:04 [INFO] Entering program name: Playwright Automated Program 1789722230634
+2026-09-18 14:34:04 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-18 14:34:04 [INFO] Entering estimated training time: 30 minutes
+2026-09-18 14:34:04 [INFO] Entering program start date: 2026-09-18
+2026-09-18 14:34:04 [INFO] Toggling "Assessment required"
+2026-09-18 14:34:05 [INFO] Saving program
+2026-09-18 14:34:06 [INFO] Searching program: Playwright Automated Program 1789722230634
+2026-09-18 14:34:07 [INFO] Validating program was created: Playwright Automated Program 1789722230634
+2026-09-18 14:34:07 [INFO] Opening program: Playwright Automated Program 1789722230634
+2026-09-18 14:34:09 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 14:34:12 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1789722230635","startDate":"2026-09-18"}
+2026-09-18 14:34:12 [INFO] Entering topic name: Topic - Program Content Overview 1789722230635
+2026-09-18 14:34:12 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-18 14:34:12 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 14:34:12 [INFO] Saving topic
+2026-09-18 14:34:13 [INFO] Validating topic was created: Topic - Program Content Overview 1789722230635
+2026-09-18 14:34:13 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-18 14:34:14 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1789722230635","startDate":"2026-09-18"}
+2026-09-18 14:34:14 [INFO] Entering topic name: Topic - Assessment Readiness 1789722230635
+2026-09-18 14:34:14 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-18 14:34:14 [INFO] Entering topic start date: 2026-09-18
+2026-09-18 14:34:14 [INFO] Saving topic
+2026-09-18 14:34:15 [INFO] Validating topic was created: Topic - Assessment Readiness 1789722230635
+2026-09-18 14:34:16 [INFO] Opening topic: Topic - Program Content Overview 1789722230635
+2026-09-18 14:34:17 [INFO] Switching to Training Content tab
+2026-09-18 14:34:19 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-18 14:34:19 [INFO] Clicking Add Content
+2026-09-18 14:34:19 [INFO] Selecting content type: Pdf
+2026-09-18 14:34:20 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-18 14:34:20 [INFO] Entering content description: Program content PDF resource.
+2026-09-18 14:34:20 [INFO] Saving training content
+2026-09-18 14:34:21 [INFO] Activating training content: Program content PDF resource.
+2026-09-18 14:34:22 [INFO] Switching to Assessment tab
+2026-09-18 14:34:24 [INFO] Clicking New question
+2026-09-18 14:34:24 [INFO] Selecting question type: Multiple Choice
+2026-09-18 14:34:25 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-18 14:34:25 [INFO] Clicking Next on the question form
+2026-09-18 14:34:25 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-18 14:34:26 [INFO] Adding another option row
+2026-09-18 14:34:26 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-18 14:34:26 [INFO] Clicking Done on the question form
+2026-09-18 14:34:27 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-18 14:34:27 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 14:34:27 [INFO] Entering questions-to-appear count: 1
+2026-09-18 14:34:28 [INFO] Saving Assessment settings
+2026-09-18 14:34:29 [INFO] Clicking Go Back
+2026-09-18 14:34:32 [INFO] Opening topic: Topic - Assessment Readiness 1789722230635
+2026-09-18 14:34:33 [INFO] Switching to Training Content tab
+2026-09-18 14:34:35 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-18 14:34:35 [INFO] Clicking Add Content
+2026-09-18 14:34:35 [INFO] Selecting content type: Youtube video link
+2026-09-18 14:34:36 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-18 14:34:36 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-18 14:34:36 [INFO] Saving training content
+2026-09-18 14:34:36 [INFO] Activating training content: Assessment readiness video resource.
+2026-09-18 14:34:37 [INFO] Switching to Prerequisite tab
+2026-09-18 14:34:39 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1789722230635
+2026-09-18 14:34:39 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1789722230635
+2026-09-18 14:34:39 [INFO] Clicking Done on Prerequisite tab
+2026-09-18 14:34:40 [INFO] Switching to Assessment tab
+2026-09-18 14:34:41 [INFO] Clicking New question
+2026-09-18 14:34:42 [INFO] Selecting question type: Multiple Choice
+2026-09-18 14:34:43 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-18 14:34:43 [INFO] Clicking Next on the question form
+2026-09-18 14:34:43 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-18 14:34:44 [INFO] Adding another option row
+2026-09-18 14:34:44 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-18 14:34:44 [INFO] Clicking Done on the question form
+2026-09-18 14:34:45 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-18 14:34:45 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-18 14:34:45 [INFO] Entering questions-to-appear count: 1
+2026-09-18 14:34:46 [INFO] Saving Assessment settings
+2026-09-18 14:34:46 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-18 14:34:47 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-18 14:34:47 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-23 11:44:21 [INFO] Starting test: Create a new training program successfully
+2026-09-23 11:44:21 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-23 11:44:21 [INFO] Navigating to login page
+2026-09-23 11:44:34 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 11:44:35 [INFO] Validating dashboard
+2026-09-23 11:44:35 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 11:44:58 [ERROR] Test failed: Create a new training program successfully
+2026-09-23 11:44:58 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Create_a_new_training_program_successfully.png
+2026-09-23 11:45:26 [INFO] Starting test: Create a new training program successfully
+2026-09-23 11:45:26 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-23 11:45:26 [INFO] Navigating to login page
+2026-09-23 11:45:30 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 11:45:31 [INFO] Validating dashboard
+2026-09-23 11:45:31 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 11:45:41 [INFO] Validating Manage Training page is loaded
+2026-09-23 11:45:45 [INFO] Clicking Add Program
+2026-09-23 11:45:45 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790144131834","startDate":"2026-09-23"}
+2026-09-23 11:45:45 [INFO] Entering program name: Playwright Automated Program 1790144131834
+2026-09-23 11:45:46 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-23 11:45:46 [INFO] Entering estimated training time: 30 minutes
+2026-09-23 11:45:46 [INFO] Entering program start date: 2026-09-23
+2026-09-23 11:45:46 [INFO] Toggling "Assessment required"
+2026-09-23 11:45:46 [INFO] Saving program
+2026-09-23 11:45:47 [INFO] Searching program: Playwright Automated Program 1790144131834
+2026-09-23 11:45:48 [INFO] Validating program was created: Playwright Automated Program 1790144131834
+2026-09-23 11:45:50 [INFO] ===== Manage Training Test Execution Completed Successfully =====
+2026-09-23 11:45:50 [INFO] Test passed: Create a new training program successfully
+2026-09-23 11:45:50 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_a_new_training_program_successfully.png
+2026-09-23 11:46:19 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 11:46:19 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-23 11:46:19 [INFO] Navigating to login page
+2026-09-23 11:46:24 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 11:46:25 [INFO] Validating dashboard
+2026-09-23 11:46:25 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 11:46:37 [INFO] Validating Manage Training page is loaded
+2026-09-23 11:46:41 [INFO] Clicking Add Program
+2026-09-23 11:46:41 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790144185972","startDate":"2026-09-23"}
+2026-09-23 11:46:41 [INFO] Entering program name: Playwright Automated Program 1790144185972
+2026-09-23 11:46:42 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-23 11:46:42 [INFO] Entering estimated training time: 30 minutes
+2026-09-23 11:46:42 [INFO] Entering program start date: 2026-09-23
+2026-09-23 11:46:42 [INFO] Toggling "Assessment required"
+2026-09-23 11:46:42 [INFO] Saving program
+2026-09-23 11:46:43 [INFO] Searching program: Playwright Automated Program 1790144185972
+2026-09-23 11:46:44 [INFO] Validating program was created: Playwright Automated Program 1790144185972
+2026-09-23 11:46:45 [INFO] Opening program: Playwright Automated Program 1790144185972
+2026-09-23 11:46:46 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-23 11:46:58 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 11:46:58 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-23 11:48:05 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 11:48:05 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-23 11:48:05 [INFO] Navigating to login page
+2026-09-23 11:48:15 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 11:48:17 [INFO] Validating dashboard
+2026-09-23 11:48:17 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 11:52:33 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 11:52:33 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-23 11:52:33 [INFO] Navigating to login page
+2026-09-23 11:52:41 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 11:52:42 [INFO] Validating dashboard
+2026-09-23 11:52:42 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 11:52:51 [INFO] Validating Manage Training page is loaded
+2026-09-23 11:52:56 [INFO] Clicking Add Program
+2026-09-23 11:52:56 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790144562802","startDate":"2026-09-23"}
+2026-09-23 11:52:56 [INFO] Entering program name: Playwright Automated Program 1790144562802
+2026-09-23 11:52:57 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-23 11:52:57 [INFO] Entering estimated training time: 30 minutes
+2026-09-23 11:52:57 [INFO] Entering program start date: 2026-09-23
+2026-09-23 11:52:57 [INFO] Toggling "Assessment required"
+2026-09-23 11:52:57 [INFO] Saving program
+2026-09-23 11:52:58 [INFO] Searching program: Playwright Automated Program 1790144562802
+2026-09-23 11:52:59 [INFO] Validating program was created: Playwright Automated Program 1790144562802
+2026-09-23 11:53:00 [INFO] Opening program: Playwright Automated Program 1790144562802
+2026-09-23 11:53:01 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-23 11:53:14 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 11:53:14 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-23 22:40:55 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 22:40:55 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-23 22:40:55 [INFO] Navigating to login page
+2026-09-23 22:41:10 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 22:41:14 [INFO] Validating dashboard
+2026-09-23 22:41:14 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 22:41:35 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 22:41:35 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-23 22:41:50 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 22:41:50 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-23 22:41:50 [INFO] Navigating to login page
+2026-09-23 22:42:05 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-23 22:42:08 [INFO] Validating dashboard
+2026-09-23 22:42:08 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-23 22:42:33 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-23 22:42:33 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:32:39 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790229759648348 =====
+2026-09-24 11:32:39 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 11:33:47 [ERROR] locationHead screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor_locationHead.png
+2026-09-24 11:33:48 [ERROR] provider screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor_provider.png
+2026-09-24 11:34:45 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790229885145758 =====
+2026-09-24 11:34:45 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 11:35:15 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 11:35:25 [INFO] [Provider] Creating program: ETM E2E Program 1790229885145758
+2026-09-24 11:35:31 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 11:35:31 [INFO] [Provider] Searching program: ETM E2E Program 1790229885145758
+2026-09-24 11:35:32 [INFO] [Provider] Validating program saved: ETM E2E Program 1790229885145758
+2026-09-24 11:35:32 [INFO] [Provider] Opening program: ETM E2E Program 1790229885145758
+2026-09-24 11:36:04 [ERROR] locationHead screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor_locationHead.png
+2026-09-24 11:36:04 [ERROR] provider screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor_provider.png
+2026-09-24 11:39:36 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:39:36 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 11:39:36 [INFO] Navigating to login page
+2026-09-24 11:40:00 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 11:40:01 [INFO] Validating dashboard
+2026-09-24 11:40:01 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 11:40:13 [INFO] Validating Manage Training page is loaded
+2026-09-24 11:40:18 [INFO] Clicking Add Program
+2026-09-24 11:40:18 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790230201684","startDate":"2026-09-24"}
+2026-09-24 11:40:18 [INFO] Entering program name: Playwright Automated Program 1790230201684
+2026-09-24 11:40:18 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-24 11:40:18 [INFO] Entering estimated training time: 30 minutes
+2026-09-24 11:40:19 [INFO] Entering program start date: 2026-09-24
+2026-09-24 11:40:19 [INFO] Toggling "Assessment required"
+2026-09-24 11:40:19 [INFO] Saving program
+2026-09-24 11:40:20 [INFO] Searching program: Playwright Automated Program 1790230201684
+2026-09-24 11:40:21 [INFO] Validating program was created: Playwright Automated Program 1790230201684
+2026-09-24 11:40:22 [INFO] Opening program: Playwright Automated Program 1790230201684
+2026-09-24 11:40:23 [INFO] Opening the Add (topic) dropdown and choosing "New topic"
+2026-09-24 11:40:36 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:40:36 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:46:51 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:46:51 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 11:46:51 [INFO] Navigating to login page
+2026-09-24 11:46:55 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 11:46:56 [INFO] Validating dashboard
+2026-09-24 11:46:56 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 11:47:12 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:47:12 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:47:37 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:47:37 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 11:47:37 [INFO] Navigating to login page
+2026-09-24 11:49:12 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 11:49:24 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:49:24 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:50:49 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:50:49 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 11:50:49 [INFO] Navigating to login page
+2026-09-24 11:50:57 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 11:50:58 [INFO] Validating dashboard
+2026-09-24 11:50:58 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 11:51:14 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:51:14 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:54:24 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:54:24 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 11:54:24 [INFO] Navigating to login page
+2026-09-24 11:54:28 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 11:54:30 [INFO] Validating dashboard
+2026-09-24 11:54:30 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 11:54:45 [ERROR] Test failed: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:54:45 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:56:27 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:56:27 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 11:56:27 [INFO] Navigating to login page
+2026-09-24 11:56:34 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 11:56:35 [INFO] Validating dashboard
+2026-09-24 11:56:35 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 11:56:51 [INFO] Validating Manage Training page is loaded
+2026-09-24 11:56:55 [INFO] Clicking Add Program
+2026-09-24 11:56:56 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790231195831","startDate":"2026-09-24"}
+2026-09-24 11:56:56 [INFO] Entering program name: Playwright Automated Program 1790231195831
+2026-09-24 11:56:56 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-24 11:56:56 [INFO] Entering estimated training time: 30 minutes
+2026-09-24 11:56:56 [INFO] Entering program start date: 2026-09-24
+2026-09-24 11:56:56 [INFO] Toggling "Assessment required"
+2026-09-24 11:56:57 [INFO] Saving program
+2026-09-24 11:56:58 [INFO] Searching program: Playwright Automated Program 1790231195831
+2026-09-24 11:56:59 [INFO] Validating program was created: Playwright Automated Program 1790231195831
+2026-09-24 11:56:59 [INFO] Opening program: Playwright Automated Program 1790231195831
+2026-09-24 11:57:00 [INFO] Clicking Add Topic
+2026-09-24 11:57:03 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1790231195831","startDate":"2026-09-24"}
+2026-09-24 11:57:03 [INFO] Entering topic name: Topic - Program Content Overview 1790231195831
+2026-09-24 11:57:03 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-24 11:57:03 [INFO] Entering topic start date: 2026-09-24
+2026-09-24 11:57:03 [INFO] Saving topic
+2026-09-24 11:57:04 [INFO] Validating topic was created: Topic - Program Content Overview 1790231195831
+2026-09-24 11:57:04 [INFO] Clicking Add Topic
+2026-09-24 11:57:05 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1790231195831","startDate":"2026-09-24"}
+2026-09-24 11:57:05 [INFO] Entering topic name: Topic - Assessment Readiness 1790231195831
+2026-09-24 11:57:05 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-24 11:57:05 [INFO] Entering topic start date: 2026-09-24
+2026-09-24 11:57:05 [INFO] Saving topic
+2026-09-24 11:57:06 [INFO] Validating topic was created: Topic - Assessment Readiness 1790231195831
+2026-09-24 11:57:06 [INFO] Opening topic: Topic - Program Content Overview 1790231195831
+2026-09-24 11:57:07 [INFO] Switching to Training Content tab
+2026-09-24 11:57:10 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-24 11:57:10 [INFO] Clicking Add Content
+2026-09-24 11:57:10 [INFO] Selecting content type: Pdf
+2026-09-24 11:57:11 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-24 11:57:11 [INFO] Entering content description: Program content PDF resource.
+2026-09-24 11:57:11 [INFO] Saving training content
+2026-09-24 11:57:12 [INFO] Activating training content: Program content PDF resource.
+2026-09-24 11:57:13 [INFO] Switching to Assessment tab
+2026-09-24 11:57:14 [INFO] Clicking New question
+2026-09-24 11:57:15 [INFO] Selecting question type: Multiple Choice
+2026-09-24 11:57:15 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-24 11:57:15 [INFO] Clicking Next on the question form
+2026-09-24 11:57:16 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-24 11:57:17 [INFO] Adding another option row
+2026-09-24 11:57:17 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-24 11:57:17 [INFO] Clicking Done on the question form
+2026-09-24 11:57:18 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-24 11:57:18 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-24 11:57:18 [INFO] Entering questions-to-appear count: 1
+2026-09-24 11:57:19 [INFO] Saving Assessment settings
+2026-09-24 11:57:19 [INFO] Clicking Go Back
+2026-09-24 11:57:21 [INFO] Opening topic: Topic - Assessment Readiness 1790231195831
+2026-09-24 11:57:22 [INFO] Switching to Training Content tab
+2026-09-24 11:57:23 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-24 11:57:23 [INFO] Clicking Add Content
+2026-09-24 11:57:23 [INFO] Selecting content type: Youtube video link
+2026-09-24 11:57:24 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-24 11:57:24 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-24 11:57:24 [INFO] Saving training content
+2026-09-24 11:57:24 [INFO] Activating training content: Assessment readiness video resource.
+2026-09-24 11:57:24 [INFO] Switching to Prerequisite tab
+2026-09-24 11:57:26 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1790231195831
+2026-09-24 11:57:27 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1790231195831
+2026-09-24 11:57:27 [INFO] Clicking Done on Prerequisite tab
+2026-09-24 11:57:27 [INFO] Switching to Assessment tab
+2026-09-24 11:57:28 [INFO] Clicking New question
+2026-09-24 11:57:29 [INFO] Selecting question type: Multiple Choice
+2026-09-24 11:57:29 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-24 11:57:30 [INFO] Clicking Next on the question form
+2026-09-24 11:57:30 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-24 11:57:31 [INFO] Adding another option row
+2026-09-24 11:57:31 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-24 11:57:31 [INFO] Clicking Done on the question form
+2026-09-24 11:57:32 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-24 11:57:32 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-24 11:57:32 [INFO] Entering questions-to-appear count: 1
+2026-09-24 11:57:33 [INFO] Saving Assessment settings
+2026-09-24 11:57:33 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-24 11:57:33 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 11:57:33 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png
+2026-09-24 11:57:52 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 11:57:53 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 179023127305120 =====
+2026-09-24 11:57:53 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 11:58:11 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 11:58:19 [INFO] [Provider] Creating program: ETM E2E Program 179023127305120
+2026-09-24 11:58:25 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 11:58:25 [INFO] [Provider] Searching program: ETM E2E Program 179023127305120
+2026-09-24 11:58:26 [INFO] [Provider] Validating program saved: ETM E2E Program 179023127305120
+2026-09-24 11:58:26 [INFO] [Provider] Opening program: ETM E2E Program 179023127305120
+2026-09-24 11:58:30 [INFO] [Provider] Adding topic: ETM E2E Topic 1 179023127305120
+2026-09-24 11:58:31 [INFO] [Provider] Opening topic: ETM E2E Topic 1 179023127305120
+2026-09-24 11:58:32 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 11:58:32 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 11:58:49 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 11:58:49 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:15:54 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:15:55 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790232355031364 =====
+2026-09-24 12:15:55 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:16:10 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:16:26 [INFO] [Provider] Creating program: ETM E2E Program 1790232355031364
+2026-09-24 12:16:33 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:16:33 [INFO] [Provider] Searching program: ETM E2E Program 1790232355031364
+2026-09-24 12:16:33 [INFO] [Provider] Validating program saved: ETM E2E Program 1790232355031364
+2026-09-24 12:16:33 [INFO] [Provider] Opening program: ETM E2E Program 1790232355031364
+2026-09-24 12:16:37 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790232355031364
+2026-09-24 12:16:39 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790232355031364
+2026-09-24 12:16:39 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:16:39 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:16:56 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:16:56 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:27:09 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:27:09 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790233029231839 =====
+2026-09-24 12:27:09 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:27:25 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:27:33 [INFO] [Provider] Creating program: ETM E2E Program 1790233029231839
+2026-09-24 12:27:39 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:27:39 [INFO] [Provider] Searching program: ETM E2E Program 1790233029231839
+2026-09-24 12:27:40 [INFO] [Provider] Validating program saved: ETM E2E Program 1790233029231839
+2026-09-24 12:27:40 [INFO] [Provider] Opening program: ETM E2E Program 1790233029231839
+2026-09-24 12:27:44 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790233029231839
+2026-09-24 12:27:45 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790233029231839
+2026-09-24 12:27:46 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:27:46 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:27:47 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:27:49 [INFO] [Provider] Adding active training content: Sample content 1790233029231839
+2026-09-24 12:27:49 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 12:27:59 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:27:59 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:44:11 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:44:11 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234051569498 =====
+2026-09-24 12:44:11 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:44:24 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:44:41 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:44:41 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:45:05 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:45:05 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234105764987 =====
+2026-09-24 12:45:05 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:45:19 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:45:27 [INFO] [Provider] Creating program: ETM E2E Program 1790234105764987
+2026-09-24 12:45:34 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:45:34 [INFO] [Provider] Searching program: ETM E2E Program 1790234105764987
+2026-09-24 12:45:35 [INFO] [Provider] Validating program saved: ETM E2E Program 1790234105764987
+2026-09-24 12:45:35 [INFO] [Provider] Opening program: ETM E2E Program 1790234105764987
+2026-09-24 12:45:38 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790234105764987
+2026-09-24 12:45:40 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234105764987
+2026-09-24 12:45:40 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:45:41 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:45:42 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:45:42 [INFO] [Provider] Saving Role based availability
+2026-09-24 12:45:47 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.6761571372160784&operate=SaveRoleRestrict&topicId=554&role=true&roleids=345;-3
+2026-09-24 12:46:03 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:46:03 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:46:51 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:46:51 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234211095985 =====
+2026-09-24 12:46:51 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:47:08 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:47:15 [INFO] [Provider] Creating program: ETM E2E Program 1790234211095985
+2026-09-24 12:47:22 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:47:22 [INFO] [Provider] Searching program: ETM E2E Program 1790234211095985
+2026-09-24 12:47:22 [INFO] [Provider] Validating program saved: ETM E2E Program 1790234211095985
+2026-09-24 12:47:22 [INFO] [Provider] Opening program: ETM E2E Program 1790234211095985
+2026-09-24 12:47:26 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790234211095985
+2026-09-24 12:47:27 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234211095985
+2026-09-24 12:47:28 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:47:29 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:47:29 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:47:29 [INFO] [Provider] Saving Role based availability
+2026-09-24 12:47:35 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.7392432528332236&operate=SaveRoleRestrict&topicId=555&role=true&roleids=345;-3
+2026-09-24 12:47:35 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 12:48:05 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:48:05 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:48:38 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:48:38 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234318180771 =====
+2026-09-24 12:48:38 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:48:48 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:48:56 [INFO] [Provider] Creating program: ETM E2E Program 1790234318180771
+2026-09-24 12:49:03 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:49:03 [INFO] [Provider] Searching program: ETM E2E Program 1790234318180771
+2026-09-24 12:49:03 [INFO] [Provider] Validating program saved: ETM E2E Program 1790234318180771
+2026-09-24 12:49:03 [INFO] [Provider] Opening program: ETM E2E Program 1790234318180771
+2026-09-24 12:49:06 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790234318180771
+2026-09-24 12:49:08 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234318180771
+2026-09-24 12:49:08 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:49:09 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:49:10 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:49:10 [INFO] [Provider] Saving Role based availability
+2026-09-24 12:49:15 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.9575253002634799&operate=SaveRoleRestrict&topicId=556&role=true&roleids=345;-3
+2026-09-24 12:49:15 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 12:49:19 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234318180771
+2026-09-24 12:49:19 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:49:20 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:49:21 [INFO] [Provider] Adding active training content: Sample content 1790234318180771
+2026-09-24 12:49:21 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 12:49:23 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 12:49:24 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790234318180771
+2026-09-24 12:49:27 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:49:27 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:49:58 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:49:58 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234398303581 =====
+2026-09-24 12:49:58 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:50:08 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:50:16 [INFO] [Provider] Creating program: ETM E2E Program 1790234398303581
+2026-09-24 12:50:22 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:50:22 [INFO] [Provider] Searching program: ETM E2E Program 1790234398303581
+2026-09-24 12:50:23 [INFO] [Provider] Validating program saved: ETM E2E Program 1790234398303581
+2026-09-24 12:50:23 [INFO] [Provider] Opening program: ETM E2E Program 1790234398303581
+2026-09-24 12:50:26 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790234398303581
+2026-09-24 12:50:28 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234398303581
+2026-09-24 12:50:28 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:50:29 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:50:30 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:50:30 [INFO] [Provider] Saving Role based availability
+2026-09-24 12:50:35 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.4831097729086965&operate=SaveRoleRestrict&topicId=557&role=true&roleids=345;-3
+2026-09-24 12:50:35 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 12:50:38 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234398303581
+2026-09-24 12:50:38 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:50:39 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:50:40 [INFO] [Provider] Adding active training content: Sample content 1790234398303581
+2026-09-24 12:50:40 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 12:50:42 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 12:50:43 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790234398303581
+2026-09-24 12:50:46 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:50:46 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:51:35 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:51:35 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234495966536 =====
+2026-09-24 12:51:35 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:51:45 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:51:53 [INFO] [Provider] Creating program: ETM E2E Program 1790234495966536
+2026-09-24 12:51:59 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:51:59 [INFO] [Provider] Searching program: ETM E2E Program 1790234495966536
+2026-09-24 12:52:00 [INFO] [Provider] Validating program saved: ETM E2E Program 1790234495966536
+2026-09-24 12:52:00 [INFO] [Provider] Opening program: ETM E2E Program 1790234495966536
+2026-09-24 12:52:03 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790234495966536
+2026-09-24 12:52:05 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234495966536
+2026-09-24 12:52:05 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:52:06 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:52:07 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:52:07 [INFO] [Provider] Saving Role based availability
+2026-09-24 12:52:12 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.23707679238451662&operate=SaveRoleRestrict&topicId=558&role=true&roleids=345;-3
+2026-09-24 12:52:12 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 12:52:15 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234495966536
+2026-09-24 12:52:15 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:52:16 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:52:17 [INFO] [Provider] Adding active training content: Sample content 1790234495966536
+2026-09-24 12:52:17 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 12:52:19 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 12:52:20 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790234495966536
+2026-09-24 12:52:24 [INFO] [Provider] Adding question: ETM E2E Question 2 - 1790234495966536
+2026-09-24 12:52:28 [INFO] [Provider] Adding question: ETM E2E Question 3 - 1790234495966536
+2026-09-24 12:52:32 [INFO] [Provider] Assessment settings: questions to display = 3
+2026-09-24 12:52:38 [INFO] [Provider] No success message matching /saved|updated|success/i was shown
+2026-09-24 12:52:38 [INFO] [Provider] Navigating back to program level
+2026-09-24 12:52:38 [INFO] [Provider] Setting program status: /^\s*Active\s*$/i
+2026-09-24 12:52:54 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:52:54 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 12:55:18 [INFO] Starting test: zz probe select dropdown
+2026-09-24 12:55:18 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:55:25 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:55:38 [INFO] [Provider] Searching program: ETM E2E Program 1790234495966536
+2026-09-24 12:55:39 [INFO] [Provider] Opening program: ETM E2E Program 1790234495966536
+2026-09-24 12:55:42 [INFO] Test passed: zz probe select dropdown
+2026-09-24 12:55:42 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\zz_probe_select_dropdown.png
+2026-09-24 12:56:36 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:56:36 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790234796057548 =====
+2026-09-24 12:56:36 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 12:56:45 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 12:56:53 [INFO] [Provider] Creating program: ETM E2E Program 1790234796057548
+2026-09-24 12:56:59 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 12:56:59 [INFO] [Provider] Searching program: ETM E2E Program 1790234796057548
+2026-09-24 12:56:59 [INFO] [Provider] Validating program saved: ETM E2E Program 1790234796057548
+2026-09-24 12:56:59 [INFO] [Provider] Opening program: ETM E2E Program 1790234796057548
+2026-09-24 12:57:03 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790234796057548
+2026-09-24 12:57:04 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234796057548
+2026-09-24 12:57:05 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:57:06 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:57:06 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 12:57:07 [INFO] [Provider] Saving Role based availability
+2026-09-24 12:57:12 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.29884830340495017&operate=SaveRoleRestrict&topicId=559&role=true&roleids=345;-3
+2026-09-24 12:57:12 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 12:57:14 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790234796057548
+2026-09-24 12:57:16 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 12:57:17 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 12:57:18 [INFO] [Provider] Adding active training content: Sample content 1790234796057548
+2026-09-24 12:57:18 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 12:57:20 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 12:57:20 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790234796057548
+2026-09-24 12:57:23 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 12:57:24 [INFO] [Provider] Adding question: ETM E2E Question 2 - 1790234796057548
+2026-09-24 12:57:27 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 12:57:28 [INFO] [Provider] Adding question: ETM E2E Question 3 - 1790234796057548
+2026-09-24 12:57:32 [INFO] [Provider] Assessment settings: questions to display = 3
+2026-09-24 12:57:38 [INFO] [Provider] No success message matching /saved|updated|success/i was shown
+2026-09-24 12:57:38 [INFO] [Provider] Navigating back to program level
+2026-09-24 12:57:38 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 12:57:38 [INFO] [Provider] Publishing the program
+2026-09-24 12:57:47 [INFO] [Provider] No success message matching /publish|success/i was shown
+2026-09-24 12:57:47 [INFO] [Provider] Validating program is published
+2026-09-24 12:57:47 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 12:57:47 [INFO] [Provider] Logging out
+2026-09-24 12:57:48 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 12:57:52 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 12:58:07 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 12:58:07 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 14:11:36 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:11:36 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790239296268821 =====
+2026-09-24 14:11:36 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 14:11:49 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 14:11:56 [INFO] [Provider] Creating program: ETM E2E Program 1790239296268821
+2026-09-24 14:12:03 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 14:12:03 [INFO] [Provider] Searching program: ETM E2E Program 1790239296268821
+2026-09-24 14:12:04 [INFO] [Provider] Validating program saved: ETM E2E Program 1790239296268821
+2026-09-24 14:12:04 [INFO] [Provider] Opening program: ETM E2E Program 1790239296268821
+2026-09-24 14:12:08 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790239296268821
+2026-09-24 14:12:09 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790239296268821
+2026-09-24 14:12:10 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 14:12:11 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 14:12:12 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 14:12:12 [INFO] [Provider] Saving Role based availability
+2026-09-24 14:12:17 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.27723226240804266&operate=SaveRoleRestrict&topicId=560&role=true&roleids=345;-3
+2026-09-24 14:12:17 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 14:12:20 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790239296268821
+2026-09-24 14:12:21 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 14:12:21 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 14:12:22 [INFO] [Provider] Adding active training content: Sample content 1790239296268821
+2026-09-24 14:12:22 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 14:12:24 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 14:12:25 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790239296268821
+2026-09-24 14:12:28 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 14:12:29 [INFO] [Provider] Adding question: ETM E2E Question 2 - 1790239296268821
+2026-09-24 14:12:33 [INFO] [Provider] Adding question: ETM E2E Question 3 - 1790239296268821
+2026-09-24 14:12:37 [INFO] [Provider] Assessment settings: questions to display = 3
+2026-09-24 14:12:43 [INFO] [Provider] No success message matching /saved|updated|success/i was shown
+2026-09-24 14:12:43 [INFO] [Provider] Navigating back to program level
+2026-09-24 14:12:44 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 14:12:44 [INFO] [Provider] Publishing the program
+2026-09-24 14:12:50 [INFO] [Provider] No success message matching /publish|success/i was shown
+2026-09-24 14:12:50 [INFO] [Provider] Validating program is published
+2026-09-24 14:12:50 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 14:12:50 [INFO] [Provider] Logging out
+2026-09-24 14:12:52 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 14:12:57 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 14:13:12 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:13:12 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 14:27:58 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:27:58 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790240278924415 =====
+2026-09-24 14:27:58 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 14:28:15 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 14:28:32 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:28:32 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 14:31:02 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:31:02 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790240462061142 =====
+2026-09-24 14:31:02 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 14:32:38 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:32:38 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 14:33:03 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:33:03 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790240583595421 =====
+2026-09-24 14:33:03 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 14:34:13 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 14:34:42 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:34:42 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 14:47:51 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:47:51 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790241471867380 =====
+2026-09-24 14:47:51 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 14:48:09 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 14:48:20 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 14:48:21 [INFO] [Location Head] Searching for: ETM E2E Program 1790241471867380
+2026-09-24 14:48:21 [INFO] [Location Head] Validating newly published program is listed: ETM E2E Program 1790241471867380
+2026-09-24 14:48:51 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 14:48:51 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 15:04:27 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 15:04:27 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790242467733266 =====
+2026-09-24 15:04:27 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 15:05:14 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 15:06:02 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 15:06:21 [INFO] [Location Head] Searching for: ETM E2E Program 1790242467733266
+2026-09-24 15:06:36 [INFO] [Location Head] Validating newly published program is listed: ETM E2E Program 1790242467733266
+2026-09-24 15:07:20 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 15:07:20 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 15:52:15 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 15:52:15 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790245335199338 =====
+2026-09-24 15:52:15 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 15:52:28 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 15:58:57 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 15:58:57 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790245737244215 =====
+2026-09-24 15:58:57 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 15:59:09 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 15:59:20 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 15:59:21 [INFO] [Location Head] Searching for training program: ETM E2E Program 1790245737244215
+2026-09-24 15:59:36 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 15:59:36 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 16:08:44 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 16:08:44 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790246324987723 =====
+2026-09-24 16:08:44 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 16:09:00 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 16:09:07 [INFO] [Provider] Creating program: ETM E2E Program 1790246324987723
+2026-09-24 16:09:14 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 16:09:14 [INFO] [Provider] Searching program: ETM E2E Program 1790246324987723
+2026-09-24 16:09:14 [INFO] [Provider] Validating program saved: ETM E2E Program 1790246324987723
+2026-09-24 16:09:14 [INFO] [Provider] Opening program: ETM E2E Program 1790246324987723
+2026-09-24 16:09:18 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790246324987723
+2026-09-24 16:09:20 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790246324987723
+2026-09-24 16:09:20 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 16:09:21 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 16:09:22 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 16:09:22 [INFO] [Provider] Saving Role based availability
+2026-09-24 16:09:27 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.8157815763270171&operate=SaveRoleRestrict&topicId=567&role=true&roleids=345;-3
+2026-09-24 16:09:27 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 16:09:30 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790246324987723
+2026-09-24 16:09:31 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 16:09:31 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 16:09:32 [INFO] [Provider] Adding active training content: Sample content 1790246324987723
+2026-09-24 16:09:32 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 16:09:35 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 16:09:36 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790246324987723
+2026-09-24 16:09:39 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 16:09:40 [INFO] [Provider] Adding question: ETM E2E Question 2 - 1790246324987723
+2026-09-24 16:09:43 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 16:09:44 [INFO] [Provider] Adding question: ETM E2E Question 3 - 1790246324987723
+2026-09-24 16:09:46 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 16:09:47 [INFO] [Provider] Assessment settings: questions to display = 3
+2026-09-24 16:09:53 [INFO] [Provider] No success message matching /saved|updated|success/i was shown
+2026-09-24 16:09:53 [INFO] [Provider] Navigating back to program level
+2026-09-24 16:10:24 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 16:10:24 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 16:16:48 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 16:16:48 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790246808094559 =====
+2026-09-24 16:16:48 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 16:17:02 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 16:17:10 [INFO] [Provider] Creating program: ETM E2E Program 1790246808094559
+2026-09-24 16:17:16 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 16:17:16 [INFO] [Provider] Searching program: ETM E2E Program 1790246808094559
+2026-09-24 16:17:17 [INFO] [Provider] Validating program saved: ETM E2E Program 1790246808094559
+2026-09-24 16:17:17 [INFO] [Provider] Opening program: ETM E2E Program 1790246808094559
+2026-09-24 16:17:20 [INFO] [Provider] Adding topic: ETM E2E Topic 1 1790246808094559
+2026-09-24 16:17:22 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790246808094559
+2026-09-24 16:17:22 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 16:17:24 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 16:17:25 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 16:17:25 [INFO] [Provider] Saving Role based availability
+2026-09-24 16:17:30 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.3293452943588723&operate=SaveRoleRestrict&topicId=568&role=true&roleids=345;-3
+2026-09-24 16:17:30 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 16:17:33 [INFO] [Provider] Opening topic: ETM E2E Topic 1 1790246808094559
+2026-09-24 16:17:34 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 16:17:35 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 16:17:35 [INFO] [Provider] Adding active training content: Sample content 1790246808094559
+2026-09-24 16:17:35 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 16:17:38 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 16:17:39 [INFO] [Provider] Adding question: ETM E2E Question 1 - 1790246808094559
+2026-09-24 16:17:43 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 16:17:44 [INFO] [Provider] Adding question: ETM E2E Question 2 - 1790246808094559
+2026-09-24 16:17:46 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 16:17:47 [INFO] [Provider] Adding question: ETM E2E Question 3 - 1790246808094559
+2026-09-24 16:17:50 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 16:17:51 [INFO] [Provider] Assessment settings: questions to display = 3
+2026-09-24 16:17:57 [INFO] [Provider] No success message matching /saved|updated|success/i was shown
+2026-09-24 16:17:57 [INFO] [Provider] Navigating back to program level
+2026-09-24 16:17:58 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 16:17:58 [INFO] [Provider] Publishing the program
+2026-09-24 16:18:05 [INFO] [Provider] No success message matching /publish|success/i was shown
+2026-09-24 16:18:05 [INFO] [Provider] Validating program is published
+2026-09-24 16:18:05 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 16:18:06 [INFO] [Provider] Logging out
+2026-09-24 16:18:07 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 16:18:12 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 16:18:35 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 16:18:35 [INFO] [Location Head] Searching for training program: ETM E2E Program 1790246808094559
+2026-09-24 16:18:35 [INFO] [Location Head] Validating newly published program is listed: ETM E2E Program 1790246808094559
+2026-09-24 16:18:35 [INFO] [Location Head] Opening program: ETM E2E Program 1790246808094559
+2026-09-24 16:18:35 [INFO] [Location Head] Switching to "Available" tab
+2026-09-24 16:18:51 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 16:18:51 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 16:24:16 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 16:24:16 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790247256846503 =====
+2026-09-24 16:24:16 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 16:24:30 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 16:24:41 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 16:24:42 [INFO] [Location Head] Searching for training program: ETM E2E Program 1790247256846503
+2026-09-24 16:24:42 [INFO] [Location Head] Validating newly published program is listed: ETM E2E Program 1790247256846503
+2026-09-24 16:25:12 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 16:25:12 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 17:47:37 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 17:47:37 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 179025225780630 =====
+2026-09-24 17:47:37 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 17:48:56 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 17:48:56 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 17:49:19 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 17:49:19 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790252359776799 =====
+2026-09-24 17:49:19 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 17:50:18 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 17:50:40 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 17:50:40 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 17:51:21 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 17:51:21 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790252481917880 =====
+2026-09-24 17:51:21 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 17:51:39 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 17:51:50 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 17:51:51 [INFO] [Location Head] Searching for training program: ETM E2E Program 1790252481917880
+2026-09-24 17:51:51 [INFO] [Location Head] Validating newly published program is listed: ETM E2E Program 1790252481917880
+2026-09-24 17:52:21 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 17:52:21 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 21:38:16 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:38:16 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:38:16 [INFO] Navigating to login page
+2026-09-24 21:42:34 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:42:34 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:42:34 [INFO] Navigating to login page
+2026-09-24 21:42:47 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 21:42:52 [INFO] Validating dashboard
+2026-09-24 21:42:53 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 21:43:08 [ERROR] Test failed: Create a new training program successfully
+2026-09-24 21:43:08 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Create_a_new_training_program_successfully.png
+2026-09-24 21:43:28 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:43:28 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:43:28 [INFO] Navigating to login page
+2026-09-24 21:43:41 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 21:43:43 [INFO] Validating dashboard
+2026-09-24 21:43:43 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 21:44:01 [ERROR] Test failed: Create a new training program successfully
+2026-09-24 21:44:01 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Create_a_new_training_program_successfully.png
+2026-09-24 21:44:22 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:44:22 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:44:22 [INFO] Navigating to login page
+2026-09-24 21:44:35 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 21:44:37 [INFO] Validating dashboard
+2026-09-24 21:44:37 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 21:44:56 [INFO] Validating Manage Training page is loaded
+2026-09-24 21:45:01 [INFO] Clicking Add Program
+2026-09-24 21:45:03 [ERROR] Test failed: Create a new training program successfully
+2026-09-24 21:45:03 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Create_a_new_training_program_successfully.png
+2026-09-24 21:45:03 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790266477594","startDate":"2026-09-24"}
+2026-09-24 21:45:03 [INFO] Entering program name: Playwright Automated Program 1790266477594
+2026-09-24 21:45:24 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:45:24 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:45:24 [INFO] Navigating to login page
+2026-09-24 21:45:51 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 21:45:53 [INFO] Validating dashboard
+2026-09-24 21:45:53 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 21:46:03 [ERROR] Test failed: Create a new training program successfully
+2026-09-24 21:46:03 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Create_a_new_training_program_successfully.png
+2026-09-24 21:48:31 [INFO] Starting test: Create student and validate via search successfully
+2026-09-24 21:48:31 [INFO] ===== Admissions Test Execution Started =====
+2026-09-24 21:48:31 [INFO] Navigating to login page
+2026-09-24 21:48:44 [INFO] Logging in with user: oceanic.admin@yopmail.com
+2026-09-24 21:48:47 [INFO] Validating dashboard
+2026-09-24 21:48:47 [INFO] Navigating: Education Providers > Applications > Admissions
+2026-09-24 21:49:01 [INFO] Validating Admissions page loaded
+2026-09-24 21:49:06 [INFO] Clicking New student button
+2026-09-24 21:49:08 [INFO] Entering student email: Divya.1790266727159@yopmail.com
+2026-09-24 21:49:08 [INFO] Selecting mobile country code: IND (+91)
+2026-09-24 21:49:09 [INFO] Entering mobile number: 7033021525
+2026-09-24 21:49:09 [INFO] Selecting title: Mrs
+2026-09-24 21:49:09 [INFO] Entering given name: Divya
+2026-09-24 21:49:09 [INFO] Entering family name: Paul
+2026-09-24 21:49:09 [INFO] Entering preferred name: Divya
+2026-09-24 21:49:09 [INFO] Selecting gender: Female
+2026-09-24 21:49:10 [INFO] Entering date of birth: 2012-06-02
+2026-09-24 21:49:10 [INFO] Selecting marital status: Married
+2026-09-24 21:49:10 [INFO] Entering date of marriage: 2020-05-15
+2026-09-24 21:49:10 [INFO] Selecting preferred study destination: India
+2026-09-24 21:49:10 [INFO] Selecting country of birth: India
+2026-09-24 21:49:11 [INFO] Selecting country of citizenship: India
+2026-09-24 21:49:11 [INFO] Selecting country of current residency: India
+2026-09-24 21:49:12 [INFO] Entering emergency contact given name: Amit
+2026-09-24 21:49:12 [INFO] Selecting relationship to student: Friend
+2026-09-24 21:49:12 [INFO] Entering emergency contact email: amit@yopmail.com
+2026-09-24 21:49:12 [INFO] Selecting emergency contact mobile country code: IND (+91)
+2026-09-24 21:49:13 [INFO] Entering emergency contact mobile number: 8126415493
+2026-09-24 21:49:13 [INFO] Selecting "Is English your first language": Yes
+2026-09-24 21:49:13 [INFO] Clicking Done to create student
+2026-09-24 21:49:13 [INFO] Validating created student profile for: Divya
+2026-09-24 21:49:32 [INFO] Validating Admissions page loaded
+2026-09-24 21:49:36 [INFO] Searching for student: Divya.1790266727159@yopmail.com
+2026-09-24 21:49:36 [INFO] Validating search result row for: Divya.1790266727159@yopmail.com
+2026-09-24 21:49:37 [INFO] ===== Admissions Test Execution Completed Successfully =====
+2026-09-24 21:49:37 [INFO] Test passed: Create student and validate via search successfully
+2026-09-24 21:49:37 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_student_and_validate_via_search_successfully.png
+2026-09-24 21:51:02 [INFO] Starting test: Create student and validate via search successfully
+2026-09-24 21:51:02 [INFO] ===== Admissions Test Execution Started =====
+2026-09-24 21:51:02 [INFO] Navigating to login page
+2026-09-24 21:51:15 [INFO] Logging in with user: oceanic.admin@yopmail.com
+2026-09-24 21:51:16 [INFO] Validating dashboard
+2026-09-24 21:51:16 [INFO] Navigating: Education Providers > Applications > Admissions
+2026-09-24 21:51:32 [INFO] Validating Admissions page loaded
+2026-09-24 21:51:38 [INFO] Clicking New student button
+2026-09-24 21:51:39 [INFO] Entering student email: Divya.1790266876980@yopmail.com
+2026-09-24 21:51:39 [INFO] Selecting mobile country code: IND (+91)
+2026-09-24 21:51:44 [INFO] Starting test: Create and allocate commission package successfully
+2026-09-24 21:51:44 [INFO] ===== Test Execution Started =====
+2026-09-24 21:51:44 [INFO] Navigating to login page
+2026-09-24 21:51:54 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 21:51:54 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790266914370901 =====
+2026-09-24 21:51:54 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 21:52:04 [INFO] Starting test: Add residential address for a student successfully
+2026-09-24 21:52:04 [INFO] ===== Student Address Test Execution Started =====
+2026-09-24 21:52:04 [INFO] Navigating to login page
+2026-09-24 21:52:12 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:52:12 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:52:12 [INFO] Navigating to login page
+2026-09-24 21:52:19 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 21:52:19 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 21:52:19 [INFO] Navigating to login page
+2026-09-24 21:55:55 [INFO] Starting test: Create student and validate via search successfully
+2026-09-24 21:55:55 [INFO] ===== Admissions Test Execution Started =====
+2026-09-24 21:55:55 [INFO] Navigating to login page
+2026-09-24 21:56:01 [INFO] Starting test: Create and allocate commission package successfully
+2026-09-24 21:56:01 [INFO] ===== Test Execution Started =====
+2026-09-24 21:56:01 [INFO] Navigating to login page
+2026-09-24 21:56:08 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 21:56:08 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790267168147989 =====
+2026-09-24 21:56:08 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 21:56:15 [INFO] Starting test: Add residential address for a student successfully
+2026-09-24 21:56:15 [INFO] ===== Student Address Test Execution Started =====
+2026-09-24 21:56:15 [INFO] Navigating to login page
+2026-09-24 21:56:22 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:56:23 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:56:23 [INFO] Navigating to login page
+2026-09-24 21:56:30 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-24 21:56:30 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-24 21:56:30 [INFO] Navigating to login page
+2026-09-24 21:59:42 [INFO] Starting test: Create a new training program successfully
+2026-09-24 21:59:42 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-24 21:59:42 [INFO] Navigating to login page
+2026-09-24 21:59:56 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-24 21:59:58 [INFO] Validating dashboard
+2026-09-24 21:59:58 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-24 22:00:13 [ERROR] Test failed: Create a new training program successfully
+2026-09-24 22:00:13 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Create_a_new_training_program_successfully.png
+2026-09-24 22:01:20 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 22:01:20 [INFO] ===== ETM end-to-end flow started for program: ETM E2E Program 1790267480421819 =====
+2026-09-24 22:01:20 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 22:01:36 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 22:01:48 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 22:01:48 [INFO] [Location Head] Searching for training program: ETM E2E Program 1790267480421819
+2026-09-24 22:01:48 [INFO] [Location Head] Validating newly published program is listed: ETM E2E Program 1790267480421819
+2026-09-24 22:14:08 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 22:14:08 [INFO] ===== ETM end-to-end flow started for program: ETM Program 1790268248819301 =====
+2026-09-24 22:14:08 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 22:14:22 [ERROR] Screenshot skipped - page already closed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 22:14:22 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 22:14:22 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-24 22:15:17 [INFO] Starting test: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 22:15:17 [INFO] ===== ETM end-to-end flow started for program: ETM Program 1790268317316472 =====
+2026-09-24 22:15:17 [INFO] [Provider] Logging in as demoworld.admin@yopmail.com
+2026-09-24 22:15:33 [INFO] [Provider] Navigating to Agents > Training > Manage Training
+2026-09-24 22:15:41 [INFO] [Provider] Creating program: ETM Program 1790268317316472
+2026-09-24 22:15:47 [INFO] [Provider] No success message matching /saved successfully|created successfully|success/i was shown
+2026-09-24 22:15:47 [INFO] [Provider] Searching program: ETM Program 1790268317316472
+2026-09-24 22:15:48 [INFO] [Provider] Validating program saved: ETM Program 1790268317316472
+2026-09-24 22:15:48 [INFO] [Provider] Opening program: ETM Program 1790268317316472
+2026-09-24 22:15:52 [INFO] [Provider] Adding topic: Topic 1 1790268317316472
+2026-09-24 22:15:53 [INFO] [Provider] Opening topic: Topic 1 1790268317316472
+2026-09-24 22:15:54 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 22:15:56 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 22:15:56 [INFO] [Provider] Availability: selecting roles Location Head, Counsellor
+2026-09-24 22:15:56 [INFO] [Provider] Saving Role based availability
+2026-09-24 22:16:02 [INFO] [Provider] Save request completed: 200 http://oca-azure-test:8401/EasyTraining/PageHandlers/TrainingHandler.ashx?rndm=0.9518045155591409&operate=SaveRoleRestrict&topicId=572&role=true&roleids=345;-3&access_method=SC
+2026-09-24 22:16:02 [INFO] [Provider] Validating availability roles persisted: Location Head, Counsellor
+2026-09-24 22:16:05 [INFO] [Provider] Opening topic: Topic 1 1790268317316472
+2026-09-24 22:16:05 [INFO] [Provider] Switching to "Availability" tab
+2026-09-24 22:16:06 [INFO] [Provider] Switching to the "Role based" availability sub-tab
+2026-09-24 22:16:07 [INFO] [Provider] Adding active training content: Sample content 1790268317316472
+2026-09-24 22:16:07 [INFO] [Provider] Switching to "Training Content" tab
+2026-09-24 22:16:10 [INFO] [Provider] Switching to "Assessment" tab
+2026-09-24 22:16:11 [INFO] [Provider] Adding question: ETM Question 1 - 1790268317316472
+2026-09-24 22:16:14 [INFO] [Provider] Pointer click did not toggle the switch - toggling it via element.click()
+2026-09-24 22:16:15 [INFO] [Provider] Adding question: ETM Question 2 - 1790268317316472
+2026-09-24 22:16:19 [INFO] [Provider] Adding question: ETM Question 3 - 1790268317316472
+2026-09-24 22:16:23 [INFO] [Provider] Assessment settings: questions to display = 3
+2026-09-24 22:16:28 [INFO] [Provider] No success message matching /saved|updated|success/i was shown
+2026-09-24 22:16:28 [INFO] [Provider] Navigating back to program level
+2026-09-24 22:16:29 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 22:16:29 [INFO] [Provider] Publishing the program
+2026-09-24 22:16:35 [INFO] [Provider] No success message matching /publish|success/i was shown
+2026-09-24 22:16:35 [INFO] [Provider] Validating program is published
+2026-09-24 22:16:35 [INFO] [Provider] Opening the program "Select" actions dropdown
+2026-09-24 22:16:35 [INFO] [Provider] Logging out
+2026-09-24 22:16:37 [INFO] Provider published "ETM Program 1790268317316472". To re-run only the Location Head steps against it, set "existingProgramName" in test-data/etmData.json to this name.
+2026-09-24 22:16:37 [INFO] [Location Head] Logging in as prisha@yopmail.com
+2026-09-24 22:16:42 [INFO] [Location Head] Navigating to Education Providers > Trainings > Manage Training
+2026-09-24 22:16:52 [INFO] [Location Head] Validating Nomination Pending tile
+2026-09-24 22:16:57 [INFO] [Location Head] Searching for training program: ETM Program 1790268317316472
+2026-09-24 22:16:58 [INFO] [Location Head] Validating only the newly published program is listed: ETM Program 1790268317316472
+2026-09-24 22:16:58 [INFO] [Location Head] Opening program: ETM Program 1790268317316472
+2026-09-24 22:16:58 [INFO] [Location Head] Switching to "Available" tab
+2026-09-24 22:17:15 [ERROR] Test failed: Provider publishes a program and Location Head nominates a counsellor
+2026-09-24 22:17:15 [ERROR] Failure screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\failure-screenshots\Provider_publishes_a_program_and_Location_Head_nominates_a_counsellor.png
+2026-09-25 15:23:09 [INFO] Starting test: Create a new training program successfully
+2026-09-25 15:23:09 [INFO] ===== Manage Training Test Execution Started =====
+2026-09-25 15:23:09 [INFO] Navigating to login page
+2026-09-25 15:23:15 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-25 15:23:16 [INFO] Validating dashboard
+2026-09-25 15:23:17 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-25 15:23:34 [INFO] Validating Manage Training page is loaded
+2026-09-25 15:23:38 [INFO] Clicking Add Program
+2026-09-25 15:23:39 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790329997021","startDate":"2026-09-25"}
+2026-09-25 15:23:39 [INFO] Entering program name: Playwright Automated Program 1790329997021
+2026-09-25 15:23:39 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-25 15:23:39 [INFO] Entering estimated training time: 30 minutes
+2026-09-25 15:23:40 [INFO] Entering program start date: 2026-09-25
+2026-09-25 15:23:40 [INFO] Toggling "Assessment required"
+2026-09-25 15:23:40 [INFO] Saving program
+2026-09-25 15:23:41 [INFO] Searching program: Playwright Automated Program 1790329997021
+2026-09-25 15:23:42 [INFO] Validating program was created: Playwright Automated Program 1790329997021
+2026-09-25 15:23:42 [INFO] ===== Manage Training Test Execution Completed Successfully =====
+2026-09-25 15:23:43 [INFO] Test passed: Create a new training program successfully
+2026-09-25 15:23:43 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Create_a_new_training_program_successfully.png
+2026-09-25 15:24:24 [INFO] Starting test: Add topics with training content, prerequisite and assessment to a program
+2026-09-25 15:24:24 [INFO] ===== Topic/Assessment Test Execution Started =====
+2026-09-25 15:24:24 [INFO] Navigating to login page
+2026-09-25 15:24:30 [INFO] Logging in with user: demoworld.admin@yopmail.com
+2026-09-25 15:24:32 [INFO] Validating dashboard
+2026-09-25 15:24:32 [INFO] Navigating to Agents > Training > Manage Training
+2026-09-25 15:24:48 [INFO] Validating Manage Training page is loaded
+2026-09-25 15:24:52 [INFO] Clicking Add Program
+2026-09-25 15:24:52 [INFO] Filling Add Program form: {"namePrefix":"Playwright Automated Program","description":"Automated training program created by Playwright.","estimatedTimeMinutes":30,"allowTopicGroupCreation":false,"assessmentRequired":true,"allowDownload":false,"name":"Playwright Automated Program 1790330072351","startDate":"2026-09-25"}
+2026-09-25 15:24:52 [INFO] Entering program name: Playwright Automated Program 1790330072351
+2026-09-25 15:24:53 [INFO] Entering program description: Automated training program created by Playwright.
+2026-09-25 15:24:53 [INFO] Entering estimated training time: 30 minutes
+2026-09-25 15:24:53 [INFO] Entering program start date: 2026-09-25
+2026-09-25 15:24:53 [INFO] Toggling "Assessment required"
+2026-09-25 15:24:53 [INFO] Saving program
+2026-09-25 15:24:54 [INFO] Searching program: Playwright Automated Program 1790330072351
+2026-09-25 15:24:55 [INFO] Validating program was created: Playwright Automated Program 1790330072351
+2026-09-25 15:24:55 [INFO] Opening program: Playwright Automated Program 1790330072351
+2026-09-25 15:24:56 [INFO] Clicking Add Topic
+2026-09-25 15:24:59 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Program Content Overview","description":"Introductory topic covering the core program content.","content":{"pdf":{"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Program content video resource."}},"question":{"type":"Multiple Choice","text":"Which of the following best describes the program content?","options":[{"text":"Structured lessons and assessments","correct":true},{"text":"Unrelated marketing material","correct":false}]},"questionsToAppear":1,"name":"Topic - Program Content Overview 1790330072352","startDate":"2026-09-25"}
+2026-09-25 15:24:59 [INFO] Entering topic name: Topic - Program Content Overview 1790330072352
+2026-09-25 15:24:59 [INFO] Entering topic description: Introductory topic covering the core program content.
+2026-09-25 15:24:59 [INFO] Entering topic start date: 2026-09-25
+2026-09-25 15:24:59 [INFO] Saving topic
+2026-09-25 15:25:00 [INFO] Validating topic was created: Topic - Program Content Overview 1790330072352
+2026-09-25 15:25:00 [INFO] Clicking Add Topic
+2026-09-25 15:25:01 [INFO] Filling Add Topic form: {"namePrefix":"Topic - Assessment Readiness","description":"Second topic covering assessment readiness for the program.","content":{"pdf":{"description":"Assessment readiness PDF resource.","filePath":"test-data/assets/resume.pdf"},"video":{"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}},"question":{"type":"Multiple Choice","text":"What must an agent complete before starting this topic?","options":[{"text":"The prerequisite topic","correct":true},{"text":"Nothing at all","correct":false}]},"questionsToAppear":1,"name":"Topic - Assessment Readiness 1790330072352","startDate":"2026-09-25"}
+2026-09-25 15:25:01 [INFO] Entering topic name: Topic - Assessment Readiness 1790330072352
+2026-09-25 15:25:01 [INFO] Entering topic description: Second topic covering assessment readiness for the program.
+2026-09-25 15:25:01 [INFO] Entering topic start date: 2026-09-25
+2026-09-25 15:25:01 [INFO] Saving topic
+2026-09-25 15:25:02 [INFO] Validating topic was created: Topic - Assessment Readiness 1790330072352
+2026-09-25 15:25:02 [INFO] Opening topic: Topic - Program Content Overview 1790330072352
+2026-09-25 15:25:03 [INFO] Switching to Training Content tab
+2026-09-25 15:25:05 [INFO] Adding Pdf training content: {"description":"Program content PDF resource.","filePath":"test-data/assets/resume.pdf"}
+2026-09-25 15:25:05 [INFO] Clicking Add Content
+2026-09-25 15:25:06 [INFO] Selecting content type: Pdf
+2026-09-25 15:25:06 [INFO] Uploading content file: test-data/assets/resume.pdf
+2026-09-25 15:25:06 [INFO] Entering content description: Program content PDF resource.
+2026-09-25 15:25:06 [INFO] Saving training content
+2026-09-25 15:25:07 [INFO] Activating training content: Program content PDF resource.
+2026-09-25 15:25:08 [INFO] Switching to Assessment tab
+2026-09-25 15:25:09 [INFO] Clicking New question
+2026-09-25 15:25:10 [INFO] Selecting question type: Multiple Choice
+2026-09-25 15:25:10 [INFO] Entering question text: Which of the following best describes the program content?
+2026-09-25 15:25:10 [INFO] Clicking Next on the question form
+2026-09-25 15:25:11 [INFO] Entering option 1: Structured lessons and assessments (correct: true)
+2026-09-25 15:25:12 [INFO] Adding another option row
+2026-09-25 15:25:12 [INFO] Entering option 2: Unrelated marketing material (correct: false)
+2026-09-25 15:25:12 [INFO] Clicking Done on the question form
+2026-09-25 15:25:13 [INFO] Validating question was created: Which of the following best describes the program content?
+2026-09-25 15:25:13 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-25 15:25:13 [INFO] Entering questions-to-appear count: 1
+2026-09-25 15:25:14 [INFO] Saving Assessment settings
+2026-09-25 15:25:14 [INFO] Clicking Go Back
+2026-09-25 15:25:16 [INFO] Opening topic: Topic - Assessment Readiness 1790330072352
+2026-09-25 15:25:17 [INFO] Switching to Training Content tab
+2026-09-25 15:25:18 [INFO] Adding video training content: {"type":"Youtube video link","url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ","description":"Assessment readiness video resource."}
+2026-09-25 15:25:18 [INFO] Clicking Add Content
+2026-09-25 15:25:18 [INFO] Selecting content type: Youtube video link
+2026-09-25 15:25:19 [INFO] Entering video URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-09-25 15:25:19 [INFO] Entering content description: Assessment readiness video resource.
+2026-09-25 15:25:19 [INFO] Saving training content
+2026-09-25 15:25:19 [INFO] Activating training content: Assessment readiness video resource.
+2026-09-25 15:25:20 [INFO] Switching to Prerequisite tab
+2026-09-25 15:25:22 [INFO] Searching prerequisite topic: Topic - Program Content Overview 1790330072352
+2026-09-25 15:25:22 [INFO] Selecting prerequisite topic: Topic - Program Content Overview 1790330072352
+2026-09-25 15:25:22 [INFO] Clicking Done on Prerequisite tab
+2026-09-25 15:25:23 [INFO] Switching to Assessment tab
+2026-09-25 15:25:24 [INFO] Clicking New question
+2026-09-25 15:25:24 [INFO] Selecting question type: Multiple Choice
+2026-09-25 15:25:25 [INFO] Entering question text: What must an agent complete before starting this topic?
+2026-09-25 15:25:25 [INFO] Clicking Next on the question form
+2026-09-25 15:25:25 [INFO] Entering option 1: The prerequisite topic (correct: true)
+2026-09-25 15:25:26 [INFO] Adding another option row
+2026-09-25 15:25:26 [INFO] Entering option 2: Nothing at all (correct: false)
+2026-09-25 15:25:26 [INFO] Clicking Done on the question form
+2026-09-25 15:25:27 [INFO] Validating question was created: What must an agent complete before starting this topic?
+2026-09-25 15:25:27 [INFO] Switching to the Assessment Settings sub-tab
+2026-09-25 15:25:27 [INFO] Entering questions-to-appear count: 1
+2026-09-25 15:25:28 [INFO] Saving Assessment settings
+2026-09-25 15:25:28 [INFO] ===== Topic/Assessment Test Execution Completed Successfully =====
+2026-09-25 15:25:28 [INFO] Test passed: Add topics with training content, prerequisite and assessment to a program
+2026-09-25 15:25:28 [INFO] Passed screenshot saved: C:\Users\shashwat.singh\OneDrive - Ascent One Pty Ltd\Desktop\Playwright_AscentOne_Automation\reports\passed-screenshots\Add_topics_with_training_content,_prerequisite_and_assessment_to_a_program.png

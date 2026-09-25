@@ -1,0 +1,78 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Ascent One" [ref=e7]
+      - text: 
+  - generic [ref=e10]:
+    - generic [ref=e13]:
+      - img "Ascent One" [ref=e15]
+      - heading "Sign in to Ascent One" [level=5] [ref=e16]
+      - generic [ref=e18]:
+        - generic [ref=e19]: Enter your email
+        - textbox "Type here" [active] [ref=e20]
+      - button "Next keyboard_arrow_right" [ref=e22] [cursor=pointer]:
+        - text: Next
+        - generic [ref=e23]: keyboard_arrow_right
+    - generic [ref=e25]:
+      - img "Ascent One" [ref=e26]
+      - heading "The world's first management ecosystem specifically built for education providers and agents. Created by education professionals for education professionals." [level=5] [ref=e27]
+  - contentinfo [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]:
+          - generic [ref=e34]:
+            - generic [ref=e35]: Institutions
+            - list [ref=e36]:
+              - listitem [ref=e37]:
+                - link "Admissions Management" [ref=e38] [cursor=pointer]:
+                  - /url: /site/admissions-management.html
+              - listitem [ref=e39]:
+                - link "Agent Management" [ref=e40] [cursor=pointer]:
+                  - /url: /site/agent-management.html
+              - listitem [ref=e41]:
+                - link "Marketing Management" [ref=e42] [cursor=pointer]:
+                  - /url: /site/marketing-management.html
+          - generic [ref=e44]:
+            - generic [ref=e45]: Agents
+            - list [ref=e46]:
+              - listitem [ref=e47]:
+                - link "Agency Management" [ref=e48] [cursor=pointer]:
+                  - /url: /site/easy-agency-management.html
+              - listitem [ref=e49]:
+                - link "Agreement Management" [ref=e50] [cursor=pointer]:
+                  - /url: /site/agent-agreement-manager.html
+              - listitem [ref=e51]:
+                - link "Easy Commission" [ref=e52] [cursor=pointer]:
+                  - /url: /site/agent-easy-commissions.html
+              - listitem [ref=e53]:
+                - link "Marketing Management" [ref=e54] [cursor=pointer]:
+                  - /url: /site/agent-marketing-management.html
+              - listitem [ref=e55]:
+                - link "Student Support" [ref=e56] [cursor=pointer]:
+                  - /url: /site/agent-student-support.html
+          - generic [ref=e58]:
+            - generic [ref=e59]: About us
+            - list [ref=e60]:
+              - listitem [ref=e61]:
+                - link "Who we are" [ref=e62] [cursor=pointer]:
+                  - /url: /site/who-we-are.html
+              - listitem [ref=e63]:
+                - link "Careers" [ref=e64] [cursor=pointer]:
+                  - /url: /site/careers.html
+        - generic [ref=e65]:
+          - list [ref=e67]:
+            - listitem [ref=e68]:
+              - link "Privacy Policy" [ref=e69] [cursor=pointer]:
+                - /url: https://www.iubenda.com/privacy-policy/56456908
+            - listitem [ref=e70]:
+              - link "Cookie Policy" [ref=e71] [cursor=pointer]:
+                - /url: https://www.iubenda.com/privacy-policy/56456908/cookie-policy
+            - listitem [ref=e72]:
+              - link "Terms and Conditions" [ref=e73] [cursor=pointer]:
+                - /url: https://www.iubenda.com/terms-and-conditions/56456908
+          - generic [ref=e75]:
+            - img "Ascent One" [ref=e76]
+            - paragraph [ref=e77]: Copyright © 2026
+      - img "Ascent One" [ref=e80]
