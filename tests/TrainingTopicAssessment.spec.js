@@ -1,4 +1,5 @@
 const { test, expect } = require('../fixtures/app.fixture');
+const { generateUniqueId } = require('../utils/uniqueId');
 
 test.describe('Agents > Training - Topic Content & Assessment Workflow', () => {
   test.beforeEach(async ({ loginPage, dashboardPage, users, logger }) => {
@@ -21,7 +22,7 @@ test.describe('Agents > Training - Topic Content & Assessment Workflow', () => {
   }) => {
     const programData = {
       ...trainingData.program,
-      name: `${trainingData.program.namePrefix} ${Date.now()}`,
+      name: `${trainingData.program.namePrefix} ${generateUniqueId()}`,
       startDate: new Date().toISOString().slice(0, 10)
     };
 
@@ -29,7 +30,7 @@ test.describe('Agents > Training - Topic Content & Assessment Workflow', () => {
     // run never collide, even if the spec is re-run back to back.
     const [firstTopicData, secondTopicData] = trainingData.topics.map((topic) => ({
       ...topic,
-      name: `${topic.namePrefix} ${Date.now()}`,
+      name: `${topic.namePrefix} ${generateUniqueId()}`,
       startDate: new Date().toISOString().slice(0, 10)
     }));
 

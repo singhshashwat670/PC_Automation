@@ -1,5 +1,13 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
+import fs from 'fs';
+
+// Load local secrets (e.g. LEAD_AGENT_PASSWORD) from a gitignored .env file, if present
+if (fs.existsSync('.env')) process.loadEnvFile('.env');
+
+// Local runs: headed Chrome, maximized, page fills the real window (viewport: null).
+// CI runs: headless with a fixed 1920x1080 viewport.
+const useWindowSize = !process.env.CI;
 
 /**
  * @see https://playwright.dev/docs/test-configuration
@@ -55,10 +63,14 @@ export default defineConfig({
       use: {
         browserName: 'chromium',
 
-        // Fixed viewport on CI; let the browser use its native window size locally
-        viewport: process.env.CI
-          ? { width: 1920, height: 1080 }
-          : null,
+        // Always headed locally (the maximized window needs a visible browser); a CLI
+        // `--headed`/`--headless` style override still wins. Headless on CI.
+        headless: !!process.env.CI,
+
+        // Headed local run: `null` so the page fills the whole maximized window (a fixed
+        // viewport leaves it smaller than the window). Headless/CI: `null` would fall back
+        // to 800x600 (hamburger layout, top menu off-screen), so keep 1920x1080.
+        viewport: useWindowSize ? null : { width: 1920, height: 1080 },
 
         // Launch maximized locally for easier debugging; use CI defaults on CI
         launchOptions: process.env.CI

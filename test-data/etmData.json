@@ -3,7 +3,7 @@
   "counsellorName": "",
   "existingProgramName": "",
   "program": {
-    "namePrefix": "ETM Program",
+    "namePrefix": "Program",
     "description": "E2E automated program created by Playwright.",
     "estimatedTimeMinutes": 30,
     "assessmentRequired": true,

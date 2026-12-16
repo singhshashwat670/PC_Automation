@@ -11,7 +11,7 @@ const trainingLocators = {
   programSearchInput: (page) => page.locator('#txtProgramSearch'),
   searchProgramButton: (page) => page.getByRole('button', { name: /^Search$/i }).first(),
   programPanel: (page) => page.locator('#dvProgramPanel'),
-  programRowByName: (page, programName) => page.locator('#dvProgramPanel .card').filter({ hasText: programName }),
+  programRowByName: (page, programName) => page.locator('#dvProgramPanel .card').filter({ hasText: programName }).first(),
 
   // ---------- Add Program modal ----------
   addProgramModal: (page) => page.locator('#addprogram'),

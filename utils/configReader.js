@@ -22,6 +22,11 @@ let filePath;
     console.log('Running on STAGE environment');
     filePath = 'test-data/env/stage.json';
 
+  } else if (env === 'testv5') {
+    // EAP Lead Manager suite (tests/leadManager) runs against testv5
+    console.log('Running on TESTV5 environment');
+    filePath = 'test-data/env/testv5.json';
+
   } else if (env === 'preprod') {
     console.log('Running on PREPROD environment');
     filePath = 'test-data/env/preprod.json';
@@ -32,6 +37,10 @@ let filePath;
   }
 
   return readJson(filePath);
+}
+
+function getEnvConfigByName(name) {
+  return readJson(`test-data/env/${name}.json`);
 }
 
 function getUsers() {
@@ -57,6 +66,7 @@ function getEtmData() {
 module.exports = {
   readJson,
   getEnvConfig,
+  getEnvConfigByName,
   getUsers,
   getPackageData,
   getStudentData,
