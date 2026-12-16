@@ -6,3 +6,12 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+/test-data/.name-counter.json
+
+# Local secrets
+.env
+
+# Local MCP config
+.mcp.json
+.playwright-mcp/
+playwright-mcp.config.json

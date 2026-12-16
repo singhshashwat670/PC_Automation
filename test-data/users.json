@@ -14,5 +14,10 @@
   "etmLocationHeadUser": {
     "username": "prisha@yopmail.com",
     "password": "Dell@123"
+  },
+  "leadManagerAgent": {
+    "username": "oceanic.admin@yopmail.com",
+    "password": "Door@123",
+    "_note": "Password is NOT stored in the repo. Set env var LEAD_AGENT_PASSWORD (or LEAD_AGENT_USERNAME to override the user)."
   }
 }

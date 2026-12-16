@@ -1,4 +1,5 @@
 const { test, expect } = require('../fixtures/app.fixture');
+const { generateUniqueId } = require('../utils/uniqueId');
 
 test.describe('Agents > Training - Manage Training Workflow', () => {
   test.beforeEach(async ({ loginPage, dashboardPage, users, logger }) => {
@@ -18,7 +19,7 @@ test.describe('Agents > Training - Manage Training Workflow', () => {
     // Each run needs a unique name so re-runs don't collide with a previously created programs.
     const programData = {
       ...trainingData.program,
-      name: `${trainingData.program.namePrefix} ${Date.now()}`,
+      name: `${trainingData.program.namePrefix} ${generateUniqueId()}`,
       startDate: new Date().toISOString().slice(0, 10)
     };
 

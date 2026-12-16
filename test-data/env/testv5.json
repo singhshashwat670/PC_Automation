@@ -1,0 +1,8 @@
+{
+  "env": "testv5",
+  "baseURL": "https://testv5.ascentone.org/Login.aspx",
+  "leadManagerURL": "https://testv5.ascentone.org/AgentLeads/AgentLeads.aspx?i=47&pn=Lead%20Manager&j=1335&prn=Easy%20Lead%20Management",
+  "leadDetailURL": "https://testv5.ascentone.org/AgentLeads/AgentLeadDetail.aspx?i=47&pn=Lead%20Manager&j=1335&prn=Easy%20Lead%20Management",
+  "leadSettingsURL": "https://testv5.ascentone.org/AgentLeads/Settings.aspx?i=47&pn=Lead%20Settings&j=1336&prn=Easy%20Lead%20Management",
+  "timeout": 90000
+}

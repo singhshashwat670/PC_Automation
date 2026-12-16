@@ -11,7 +11,9 @@
     "test:stage": "cross-env TEST_ENV=stage npx playwright test",
     "test:preprod": "cross-env TEST_ENV=preprod npx playwright test",
     "test:prod": "cross-env TEST_ENV=prod npx playwright test",
-    "report": "npx playwright show-report reports/html"
+    "report": "npx playwright show-report reports/html",
+    "test:leadmanager": "cross-env TEST_ENV=testv5 npx playwright test tests/leadManager --project=chromium --workers=1",
+    "test:leadmanager:headed": "cross-env TEST_ENV=testv5 npx playwright test tests/leadManager --project=chromium --workers=1 --headed"
   },
   "keywords": [
     "playwright",

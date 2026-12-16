@@ -1,3 +1,5 @@
+const { generateUniqueId } = require('./uniqueId');
+
 const todayIso = () => new Date().toISOString().slice(0, 10);
 
 /**
@@ -5,7 +7,7 @@ const todayIso = () => new Date().toISOString().slice(0, 10);
  * suffixing names with a run id so reruns never collide.
  */
 function buildEtmTestData(etmData) {
-  const runId = `${Date.now()}${Math.floor(Math.random() * 1000)}`;
+  const runId = generateUniqueId();
   return {
     providerOrgName: etmData.providerOrgName || '',
     counsellorName: etmData.counsellorName || '',

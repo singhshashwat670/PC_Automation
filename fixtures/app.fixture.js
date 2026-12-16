@@ -14,6 +14,11 @@ const StudentAddressPage = require('../pages/studentAddress.page');
 const TrainingPage = require('../pages/training.page');
 const EtmProviderPage = require('../pages/etmProvider.page');
 const EtmLocationHeadPage = require('../pages/etmLocationHead.page');
+// EAP Lead Manager suite (tests/leadManager)
+const LeadManagerPage = require('../pages/leadManager.page');
+const LeadDetailPage = require('../pages/leadDetail.page');
+const LeadSettingsPage = require('../pages/leadSettings.page');
+const LeadAppUtil = require('../utils/leadAppUtil');
 
 // Shared logger and config/test-data readers
 const logger = require('../utils/logger');
@@ -144,6 +149,38 @@ exports.test = base.test.extend({
 
   etmLocationHeadPage: async ({ page, envConfig }, use) => {
     await use(new EtmLocationHeadPage(page, envConfig));
+  },
+
+  // EAP Lead Manager page objects
+  leadManagerPage: async ({ page, envConfig }, use) => {
+    await use(new LeadManagerPage(page, envConfig));
+  },
+
+  leadDetailPage: async ({ page, envConfig }, use) => {
+    await use(new LeadDetailPage(page, envConfig));
+  },
+
+  leadSettingsPage: async ({ page, envConfig }, use) => {
+    await use(new LeadSettingsPage(page, envConfig));
+  },
+
+  /**
+   * Logs in as the Lead Manager agent before the test body runs.
+   * Username: users.json -> leadManagerAgent (or LEAD_AGENT_USERNAME)
+   * Password: env var LEAD_AGENT_PASSWORD (never committed to the repo)
+   */
+  agentLogin: async ({ loginPage, users, page }, use) => {
+    const username = process.env.LEAD_AGENT_USERNAME || users.leadManagerAgent.username;
+    const password = process.env.LEAD_AGENT_PASSWORD || users.leadManagerAgent.password;
+    if (!password) {
+      throw new Error('LEAD_AGENT_PASSWORD is not set - see tests/leadManager/README.md');
+    }
+    await loginPage.navigateToLogin();
+    await loginPage.login(username, password);
+    // Wait until the post-login landing page has finished loading
+    await page.waitForURL((url) => !/Login\.aspx/i.test(url.pathname), { timeout: 90000 });
+    await LeadAppUtil.waitForAppIdle(page);
+    await use({ username });
   }
 });
 
