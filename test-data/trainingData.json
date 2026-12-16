@@ -1,0 +1,60 @@
+{
+  "program": {
+    "namePrefix": "Playwright Automated Program",
+    "description": "Automated training program created by Playwright.",
+    "estimatedTimeMinutes": 30,
+    "allowTopicGroupCreation": false,
+    "assessmentRequired": true,
+    "allowDownload": false
+  },
+  "topics": [
+    {
+      "namePrefix": "Topic - Program Content Overview",
+      "description": "Introductory topic covering the core program content.",
+      "content": {
+        "pdf": {
+          "description": "Program content PDF resource.",
+          "filePath": "test-data/assets/resume.pdf"
+        },
+        "video": {
+          "type": "Youtube video link",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "description": "Program content video resource."
+        }
+      },
+      "question": {
+        "type": "Multiple Choice",
+        "text": "Which of the following best describes the program content?",
+        "options": [
+          { "text": "Structured lessons and assessments", "correct": true },
+          { "text": "Unrelated marketing material", "correct": false }
+        ]
+      },
+      "questionsToAppear": 1
+    },
+    {
+      "namePrefix": "Topic - Assessment Readiness",
+      "description": "Second topic covering assessment readiness for the program.",
+      "content": {
+        "pdf": {
+          "description": "Assessment readiness PDF resource.",
+          "filePath": "test-data/assets/resume.pdf"
+        },
+        "video": {
+          "type": "Youtube video link",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "description": "Assessment readiness video resource."
+        }
+      },
+      "question": {
+        "type": "Multiple Choice",
+        "text": "What must an agent complete before starting this topic?",
+        "options": [
+          { "text": "The prerequisite topic", "correct": true },
+          { "text": "Nothing at all", "correct": false }
+        ]
+      },
+      "questionsToAppear": 1
+    }
+  ]
+}

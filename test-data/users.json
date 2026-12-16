@@ -1,6 +1,18 @@
 {
   "assessorUser": {
-    "username": "aih.admin@yopmail.com",
+    "username": "oceanic.admin@yopmail.com",
     "password": "Door@123"
+  },
+  "trainingAdminUser": {
+    "username": "demoworld.admin@yopmail.com",
+    "password": "Dell@123"
+  },
+  "etmProviderUser": {
+    "username": "demoworld.admin@yopmail.com",
+    "password": "Dell@123"
+  },
+  "etmLocationHeadUser": {
+    "username": "prisha@yopmail.com",
+    "password": "Dell@123"
   }
 }

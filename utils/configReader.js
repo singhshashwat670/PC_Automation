@@ -42,9 +42,24 @@ function getPackageData() {
   return readJson('test-data/packageData.json');
 }
 
+function getStudentData() {
+  return readJson('test-data/studentData.json');
+}
+
+function getTrainingData() {
+  return readJson('test-data/trainingData.json');
+}
+
+function getEtmData() {
+  return readJson('test-data/etmData.json');
+}
+
 module.exports = {
   readJson,
   getEnvConfig,
   getUsers,
-  getPackageData
+  getPackageData,
+  getStudentData,
+  getTrainingData,
+  getEtmData
 };
